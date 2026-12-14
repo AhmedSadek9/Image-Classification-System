@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "torch_version": "2.11.0+cu128",
+  "torchvision_version": "0.26.0+cu128",
+  "device": "cuda",
+  "image_size": 224,
+  "batch_size_smoke_test": 16,
+  "num_workers": 0,
+  "normalizations": [
+    "none",
+    "imagenet"
+  ],
+  "augmentation": {
+    "horizontal_flip_p": 0.5,
+    "rotation_degrees": 15,
+    "brightness": 0.1,
+    "contrast": 0.1,
+    "saturation": 0.1,
+    "hue": 0
+  },
+  "splits": {
+    "train": {
+      "images": 10191,
+      "batches": 637
+    },
+    "val": {
+      "images": 2548,
+      "batches": 160
+    },
+    "test": {
+      "images": 3712,
+      "batches": 232
+    }
+  },
+  "test_images_decoded_in_pipeline_verification": false,
+  "checks": {
+    "scaling_and_normalization": "passed",
+    "evaluation_determinism": "passed",
+    "augmentation_guards": "passed",
+    "seeded_augmentation": "passed",
+    "loader_configuration": "passed",
+    "train_val_batches": "passed",
+    "seeded_batch_order": "passed",
+    "batch_device_transfer": "passed"
+  }
+}

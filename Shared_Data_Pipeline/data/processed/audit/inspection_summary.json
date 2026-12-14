@@ -1,0 +1,22 @@
+{
+    "dataset_name": "Petals to the Metal",
+    "random_seed": 42,
+    "num_classes": 104,
+    "original_train_images": 12753,
+    "original_test_images": 3712,
+    "total_images": 16465,
+    "valid_images": 16465,
+    "invalid_images": 0,
+    "empty_train_classes": 0,
+    "empty_test_classes": 0,
+    "whitespace_corrections": 2,
+    "file_duplicate_images": 30,
+    "pixel_duplicate_images": 30,
+    "pixel_duplicate_groups": 15,
+    "label_conflict_groups": 0,
+    "cross_split_duplicate_groups": 3,
+    "train_test_overlap_hashes": 3,
+    "unique_training_dimensions": 1,
+    "minimum_training_class_count": 18,
+    "maximum_training_class_count": 782
+}

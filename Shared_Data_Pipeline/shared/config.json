@@ -1,0 +1,29 @@
+{
+  "dataset": "Petals to the Metal",
+  "seed": 42,
+  "num_classes": 104,
+  "original_train_count": 12753,
+  "clean_pool_count": 12739,
+  "excluded_training_count": 14,
+  "train_count": 10191,
+  "val_count": 2548,
+  "test_count": 3712,
+  "validation_fraction": 0.2,
+  "index_reference": "original_train_manifest.csv (zero-based row positions)",
+  "path_base": "data/raw",
+  "exact_duplicate_policy": "exclude train-test overlaps on training side; keep first canonical training copy per remaining pixel hash; preserve test",
+  "python_version": "3.11.3",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.2",
+  "sklearn_version": "1.9.1",
+  "audit_sha256": "8281715031de03561291e13b46f10e087bdd7a9e6b810686f8b954c38beff134",
+  "split_sha256": {
+    "train.csv": "d9625ebac585e881a884a0a4d80eca3d79d5e268a44c4ea983a3048e40721d0d",
+    "val.csv": "9c0916bfab2a972726dcb7bf1d9497a5b1274db51776afeee1f60c10be40787b",
+    "test.csv": "5d9b4e38cddbe8d9fa814874e8d5fcfb5de3aa4f27251d2efd93c6d8361d7972",
+    "class_to_idx.json": "30f135b5b918ffa33c3ae81d1b1904ee0fdeb3ba6727cb3bb2bb53945c5bbe00",
+    "idx_to_class.json": "d556fe52bb0104583b7c7907121df452256193677bf19918006dde476302f6ea",
+    "train_indices.npy": "35fd7e4af5e694cd2776fa091fd0f2eb664abd68e0859ac68fe5ca42b428bb77",
+    "val_indices.npy": "ab6d360538d08274af004610c484fc87f87fea3b74bd34e126739b05a5ce693d"
+  }
+}

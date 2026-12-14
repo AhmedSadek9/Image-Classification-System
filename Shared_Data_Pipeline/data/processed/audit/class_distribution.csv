@@ -1,0 +1,105 @@
+class_id,class_name,original_train_count,original_test_count,total_count
+0,pink primrose,272,79,351
+1,hard-leaved pocket orchid,26,7,33
+2,canterbury bells,20,6,26
+3,sweet pea,21,6,27
+4,wild geranium,703,205,908
+5,tiger lily,87,25,112
+6,moon orchid,18,5,23
+7,bird of paradise,105,31,136
+8,monkshood,87,25,112
+9,globe thistle,84,24,108
+10,snapdragon,136,40,176
+11,colt's foot,43,13,56
+12,king protea,92,27,119
+13,spear thistle,263,77,340
+14,yellow iris,227,66,293
+15,globe-flower,21,6,27
+16,purple coneflower,55,16,71
+17,peruvian lily,50,14,64
+18,balloon flower,90,26,116
+19,giant white arum lily,26,8,34
+20,fire lily,19,6,25
+21,pincushion flower,96,28,124
+22,fritillary,48,14,62
+23,red ginger,19,6,25
+24,grape hyacinth,85,24,109
+25,corn poppy,83,24,107
+26,prince of wales feathers,21,6,27
+27,stemless gentian,34,10,44
+28,artichoke,119,34,153
+29,sweet william,109,32,141
+30,carnation,105,31,136
+31,garden phlox,24,7,31
+32,love in the mist,23,7,30
+33,cosmos,20,6,26
+34,alpine sea holly,18,5,23
+35,ruby-lipped cattleya,36,11,47
+36,cape flower,57,17,74
+37,great masterwort,26,8,34
+38,siam tulip,19,5,24
+39,lenten rose,73,21,94
+40,barberton daisy,64,18,82
+41,daffodil,96,28,124
+42,sword lily,63,18,81
+43,poinsettia,110,32,142
+44,bolero deep blue,18,5,23
+45,wallflower,172,50,222
+46,marigold,125,37,162
+47,buttercup,261,76,337
+48,daisy,422,123,545
+49,common dandelion,563,164,727
+50,petunia,201,58,259
+51,wild pansy,105,30,135
+52,primula,115,33,148
+53,sunflower,460,134,594
+54,lilac hibiscus,37,11,48
+55,bishop of llandaff,58,17,75
+56,gaura,89,26,115
+57,geranium,63,18,81
+58,orange dahlia,36,10,46
+59,pink-yellow dahlia,58,17,75
+60,cautleya spicata,27,8,35
+61,japanese anemone,29,8,37
+62,black-eyed susan,93,27,120
+63,silverbush,28,8,36
+64,californian poppy,55,16,71
+65,osteospermum,33,9,42
+66,spring crocus,21,6,27
+67,iris,782,228,1010
+68,windflower,260,76,336
+69,tree poppy,94,27,121
+70,gazania,104,30,134
+71,azalea,137,40,177
+72,water lily,167,49,216
+73,rose,460,134,594
+74,thorn apple,125,36,161
+75,morning glory,306,89,395
+76,passion flower,119,35,154
+77,lotus,139,41,180
+78,toad lily,86,25,111
+79,anthurium,118,34,152
+80,frangipani,153,45,198
+81,clematis,101,29,130
+82,hibiscus,134,39,173
+83,columbine,112,33,145
+84,desert-rose,31,9,40
+85,tree mallow,29,9,38
+86,magnolia,120,35,155
+87,cyclamen,146,43,189
+88,watercress,96,28,124
+89,canna lily,46,13,59
+90,hippeastrum,106,31,137
+91,bee balm,111,32,143
+92,pink quill,24,7,31
+93,foxglove,139,41,180
+94,bougainvillea,131,38,169
+95,camellia,127,37,164
+96,mallow,100,29,129
+97,mexican petunia,41,12,53
+98,bromelia,34,10,44
+99,blanket flower,24,7,31
+100,trumpet creeper,31,9,40
+101,blackberry lily,25,7,32
+102,common tulip,390,114,504
+103,wild rose,743,216,959
