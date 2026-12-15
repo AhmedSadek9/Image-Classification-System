@@ -3,9 +3,9 @@
 **Alexandria National University | Deep Learning Final Project**  
 **Author:** Hana — Member 1, Shared Data Pipeline and Qwen-VL  
 **Submission deadline:** 19 December 2026  
-**Documentation version:** 0.5.4 — 15 December 2026 (final status reconciliation and non-duplicative publication plan; previous versions retained in the changelog)  
+**Documentation version:** 0.5.5 — 15 December 2026 (successful main-branch publication and verification; previous versions retained in the changelog)  
 **Shared Data Pipeline version:** 0.6.0  
-**Status:** Phases 0–4 complete; shared pipeline delivered to the team on 14 December 2026 (member-side verification remains unconfirmed). Phase 5 Steps 5.1–5.10 completed locally on 15 December. Step 5.11: independent artifact review completed, post-install dependency snapshot created locally, and Hana’s 20-page technical PDF report prepared. Publication to the shared GitHub repository main branch and final Qwen-VL handover to Toqa remain pending. Full team CNN/ensemble comparison and combined report are outside the scope of this individual documentation.
+**Status:** Phases 0–4 complete; shared pipeline delivered to the team on 14 December 2026 (member-side verification remains unconfirmed). Phase 5 Steps 5.1–5.10 completed locally on 15 December. Step 5.11: independent artifact review completed, post-install dependency snapshot created locally, and Hana’s 20-page technical PDF report prepared. Publication to the shared GitHub repository main branch and remote-tree verification completed on 15 December 2026 (commit `2c088f9`, 34 files); final Qwen-VL handover to Toqa remains pending. Full team CNN/ensemble comparison and combined report are outside the scope of this individual documentation.
 
 **Timeline basis:** This README integrates the Phase 0–4 baseline (14 December 2026) and the consolidated Phase 5 updates (15 December 2026), followed by the completed final-test and visual-analysis update on the same date. Historical plans and interim statuses are retained as historical records; only documented completion is marked complete. No separate dates are assumed for undated intermediate Phase 5 steps. The shared pipeline version remains 0.6.0; the documentation version is an editorial revision, not a new pipeline release.
 
@@ -61,7 +61,7 @@ Reference documents: `DL_Final_Project_1(2).pdf` (university specification, pp. 
 
 ## 3. Repository structure
 
-Local experimental workspace layout (not the proposed GitHub folder layout). Final test outputs were generated locally and subsequently independently reviewed on 15 December 2026 (Section 16). The existing shared pipeline will not be duplicated in the new Qwen-VL publication folder (Sections 16.5 and 16.7):
+Local experimental workspace layout (distinct from the published GitHub folder layout). Final test outputs were generated locally and subsequently independently reviewed on 15 December 2026 (Section 16). The existing shared pipeline was not duplicated in the published Qwen-VL folder (Sections 16.5 and 16.7):
 
 ```text
 Flower_Classification/
@@ -730,7 +730,7 @@ The following requirements were documented before implementation. The observed r
 
 **Start date:** 2026-12-15
 
-**Current status (latest supplied update: 2026-12-15):** Steps 5.1–5.10 completed locally. Step 5.11 independent artifact verification and individual technical report completed; the post-install dependency snapshot was created locally. GitHub publication and Qwen-VL handover to Toqa remain pending. See Section 16 for the latest evidence. Earlier pending statuses below are historical checkpoints.
+**Current status (latest supplied update: 2026-12-15):** Steps 5.1–5.10 completed locally. Step 5.11 independent artifact verification and individual technical report completed; the post-install dependency snapshot was created locally. GitHub publication and remote-tree verification are complete; Qwen-VL handover to Toqa remains pending. See Section 16 for the latest evidence. Earlier pending statuses below are historical checkpoints.
 
 ### Phase 5 timeline and status
 
@@ -747,7 +747,7 @@ The following sequence preserves the order of the three Phase 5 updates consolid
 | 7 | Steps 5.9–5.10 — Final test notebook implementation and mocked checks | Implemented; real test inference and analysis pending at this historical checkpoint |
 | 8 | Step 5.9 — Full held-out test execution (2026-12-15) | Completed locally; 3,712 predictions |
 | 9 | Step 5.10 — Confusion analysis and visual evidence | Completed; six figures generated and displayed |
-| 10 | Step 5.11 — Final documentation and Qwen-VL handover | Core experiments, independent artifact review and individual technical report complete; GitHub publication and delivery to Toqa pending (Section 16) |
+| 10 | Step 5.11 — Final documentation and Qwen-VL handover | Core experiments, independent artifact review and individual technical report complete; GitHub publication and remote-tree verification complete; delivery to Toqa pending (Section 16) |
 
 Historical plans, estimates and verification states are retained below in their original sequence and distinguished from the latest measured outcomes.
 
@@ -956,7 +956,7 @@ Combined measured inference time: 5,801.583990 seconds (approximately 96.69 minu
 
 **Historical estimated inference time:** 3,712 × 1.230963 seconds ≈ 4,569 seconds (1.269 hours, approximately 76 minutes) based on the measured constrained-validation mean. Actual elapsed time had not yet been observed at this checkpoint; the observed final-test times are recorded below.
 
-**Next step identified at this stage:** Execute the final test notebook, inspect the observed test metrics, resource log and figures, then finalize the Qwen-VL report subsection and handover to Toqa. The test execution and visual analysis subsequently completed, followed by independent artifact review and individual technical report preparation (Section 16). GitHub publication and final handover to Toqa remain pending.
+**Next step identified at this stage:** Execute the final test notebook, inspect the observed test metrics, resource log and figures, then finalize the Qwen-VL report subsection and handover to Toqa. The test execution and visual analysis subsequently completed, followed by independent artifact review and individual technical report preparation (Section 16). GitHub publication and remote-tree verification subsequently completed; final handover to Toqa remains pending.
 
 ### Step 5.9 — Final Held-Out Test Evaluation
 
@@ -1110,17 +1110,17 @@ The executed notebook confirms that the export and plotting cells completed. At 
 
 ### Step 5.11 — Final Documentation and Team Handover
 
-**Status at the pre-review checkpoint (historical):** Core implementation, validation, final test and visual error analysis completed. Final artifact review, technical report subsection and Qwen-VL delivery to Toqa were pending. Section 16 records the subsequent completed review and report preparation; publication and handover remain pending.
+**Status at the pre-review checkpoint (historical):** Core implementation, validation, final test and visual error analysis completed. Final artifact review, technical report subsection and Qwen-VL delivery to Toqa were pending. Section 16 records the subsequent completed review and report preparation; publication subsequently completed and was verified (Section 16.5); handover remains pending.
 
 The Qwen-VL handover should include the executed setup, validation and test notebooks; checkpoint identifier and revision; frozen protocols and selected prompt; all setup/validation/test exports; six figures; pre- and post-install environment snapshots (created locally; see Section 16.4); and a concise methodology/results/limitations section for the final PDF report. No trained adapter weights or epoch checkpoints are needed because this experiment uses zero-shot inference without training. Preserve the existing shared data pipeline v0.6.0 and its already completed team delivery record. The local model cache and raw data need not be distributed when the official model identifier and dataset source are provided.
 
 **Final comparison row for Toqa:** Qwen3-VL-2B-Instruct (4-bit NF4, class-constrained zero-shot) | accuracy 52.9903% | macro F1 32.4821% | mean latency 1.1038 s/image | invalid rate 0.2155% (8/3,712) | RTX 2050 4 GiB, batch size 1.
 
-**Next action at the historical pre-review checkpoint:** Verify all saved artifacts against the notebook results, finalize the report subsection, and deliver the Qwen-VL folder to Toqa. The artifact verification and individual technical report are now complete (Section 16). The remaining actions are non-duplicative GitHub publication on `main`, remote verification and final Qwen-VL handover to Toqa. No further tuning on the test set.
+**Next action at the historical pre-review checkpoint:** Verify all saved artifacts against the notebook results, finalize the report subsection, and deliver the Qwen-VL folder to Toqa. The artifact verification and individual technical report are now complete (Section 16). Non-duplicative GitHub publication on `main` and remote-tree verification subsequently completed (Section 16.5); final Qwen-VL handover to Toqa remains outstanding. No further tuning on the test set.
 
 ## 14. Upcoming phases
 
-The remaining team-side verification, GitHub publication and final Qwen-VL handover are pending. The original Phase 5 plan and pre-artifact-review actions below are retained as historical references, with subsequent completion states explicitly identified. The individual technical report, artifact review and local dependency snapshot are complete; see Section 16.
+Team-side verification and final Qwen-VL handover are pending. GitHub publication and remote-tree verification completed on 15 December 2026. The original Phase 5 plan and pre-artifact-review actions below are retained as historical references, with subsequent completion states explicitly identified. The individual technical report, artifact review and local dependency snapshot are complete; see Section 16.
 
 ### Team handover — remaining verification
 
@@ -1131,7 +1131,7 @@ The remaining team-side verification, GitHub publication and final Qwen-VL hando
 
 ### Phase 5 — Qwen-VL zero-shot classification: original plan (historical reference)
 
-This plan was recorded at the end of Phase 4. The selection, setup, smoke benchmark, paired validation, prompt-freeze, final test execution and visual error analysis items were subsequently completed; final artifact review and individual technical report preparation were also subsequently completed. GitHub publication and Qwen-VL delivery to Toqa remain pending. See Sections 13 and 16 for the observed results and latest status.
+This plan was recorded at the end of Phase 4. The selection, setup, smoke benchmark, paired validation, prompt-freeze, final test execution and visual error analysis items were subsequently completed; final artifact review and individual technical report preparation were also subsequently completed. GitHub publication and remote-tree verification subsequently completed; Qwen-VL delivery to Toqa remains pending. See Sections 13 and 16 for the observed results and latest status.
 
 - Select and record the exact pretrained checkpoint ID, revision (where available), processor, runtime/device and resource requirements.
 - Conduct a training/validation-only smoke test, then compare basic and class-constrained zero-shot prompts on the same validation records.
@@ -1146,7 +1146,7 @@ This plan was recorded at the end of Phase 4. The selection, setup, smoke benchm
 - **Completed locally:** Executed `notebooks/06_qwen_vl_test_evaluation.ipynb` under the frozen protocol using only `class_constrained` on all 3,712 original test records. Preserve the completed test journal; do not regenerate predictions.
 - **Completed locally:** Aggregate metrics, confusion analysis and six figures were produced and displayed.
 - **Subsequently completed:** Independently inspect the saved test exports, resource log (including exact final-test peak VRAM), per-class errors, confusion analysis and generated figures against the notebook results (Sections 16.1–16.3); no test-based tuning or prompt/parser changes.
-- **Partially superseded:** Finalize the Qwen-VL report subsection and hand over to Toqa. The 20-page individual technical report was prepared (Section 16.4); publication and final Qwen-VL delivery to Toqa remain pending. Complete the combined team technical report and common evaluation deliverables as team results become available; these are separate from the completed individual report.
+- **Partially superseded:** Finalize the Qwen-VL report subsection and hand over to Toqa. The 20-page individual technical report was prepared (Section 16.4); publication and remote-tree verification subsequently completed; final Qwen-VL delivery to Toqa remains pending. Complete the combined team technical report and common evaluation deliverables as team results become available; these are separate from the completed individual report.
 
 ## 15. Progress and documentation log
 
@@ -1161,7 +1161,7 @@ This plan was recorded at the end of Phase 4. The selection, setup, smoke benchm
 | 5 — Qwen-VL model selection, environment, feasibility, smoke benchmark (Steps 5.1–5.6) | Complete; post-install snapshot created locally (Section 16.4) | Qwen3-VL-2B-Instruct selected, NF4 CUDA test passed, local setup notebook executed and 16 training-only predictions measured |
 | 5 — Paired validation and prompt selection (Steps 5.7–5.8) | Complete (2026-12-15) | 5,096 predictions across 2,548 validation images; `class_constrained` frozen; validation artifacts generated |
 | 5 — Final test and error analysis (Steps 5.9–5.10) | Implemented and mock-verified, then completed locally (2026-12-15); independent artifact review completed (Section 16.1) | All nine code cells executed; 3,712 predictions, 1,967 correct, 8 invalid; accuracy 52.9903017%, macro F1 32.4821248%, mean latency 1.1038335 s/image; six figures generated and displayed |
-| 5 — Final documentation and Qwen-VL handover (Step 5.11) | Independent verification and individual report complete; publication/delivery pending | 24-entry results archive, verified metrics, 20-page individual technical report; see Section 16 |
+| 5 — Final documentation and Qwen-VL handover (Step 5.11) | Independent verification, individual report, publication and remote-tree verification complete; delivery pending | 24-entry results archive, verified metrics, 20-page individual technical report; see Section 16 |
 | Individual technical report | Complete | Hana_Final_Technical_Report.pdf (20 pages); combined team report and other model/ensemble results remain outside this individual scope |
 
 At the 14 December 2026 documentation checkpoint, the Phase 5 progress row was pending: no checkpoint had been selected or evaluated yet. That historical state was superseded by the 15 December updates above.
@@ -1181,7 +1181,9 @@ At the 14 December 2026 documentation checkpoint, the Phase 5 progress row was p
 | 0.5.3 | 2026-12-15 | Clarified official checkpoint access, absence of trained weights, reuse of the already published shared pipeline, and local reproduction prerequisites without duplicating files on GitHub |
 | 0.5.4 | 2026-12-15 | Reconciled superseded artifact-review, dependency-snapshot and individual-report statuses; preserved historical checkpoints, all measured results and code examples; aligned the direct-main publication plan with reuse of the existing shared pipeline |
 
-These version entries are documentation milestones, not claims of existing Git tags or separate repository releases. Version 0.5.4 is editorial; the Shared Data Pipeline remains v0.6.0.
+| 0.5.5 | 2026-12-15 | Recorded successful direct-main publication of 34 files, commit `2c088f9`, verified remote tree and clean working tree, documented shared loader normalization and frozen fingerprint checks; final delivery remains pending |
+
+These version entries are documentation milestones, not claims of existing Git tags or separate repository releases. Version 0.5.5 is editorial; the Shared Data Pipeline remains v0.6.0.
 
 ### Documentation update convention
 
@@ -1264,11 +1266,11 @@ Hana executed `python -m pip freeze | Set-Content -Encoding utf8 requirements_af
 
 The 20-page individual technical report `reports/Hana_Final_Technical_Report.pdf` was prepared from the verified exports, notebooks and this README. It contains methodology, pipeline diagrams, all seven figures (including the pipeline augmentation example), final resource usage, limitations, references and an appendix of all 104 per-class results. The full team report requires the other model owners’ results and remains separate.
 
-### 16.5 Git publication and delivery — pending
+### 16.5 Git publication — completed; team delivery pending
 
-Hana requested direct publication to the existing `AhmedSadek9/Image-Classification-System` repository on `main`, without creating a new branch. The earlier proposed folder `Hana_Shared_Pipeline_QwenVL/` was superseded after Hana confirmed that the shared pipeline had already been uploaded. The new isolated publication folder is `Hana_QwenVL/`, with no new branch or pull request planned. Reuse the existing `Shared_Data_Pipeline/` folder without duplicating its loader modules, manifests, mappings, saved indices, audit files, or notebooks 01–03 (see Section 16.7). Clone or update the repository, verify the existing shared contract, add only `Hana_QwenVL/`, review staged paths, and commit and push to `main` without force. Preserve byte-exact protocol and selected-prompt files using folder-local `.gitattributes` rules; verify the existing shared manifest fingerprints without editing those files. Do not alter existing team folders or regenerate predictions. Exclude the virtual environment, raw dataset, model cache/weights, credentials and temporary files. Because the repository is public, confirm permission to publish dataset-derived images and metadata and review notebook outputs before uploading. Publication, remote verification and final Qwen-VL delivery to Toqa are not claimed complete until actually confirmed.
+**Historical publication plan (recorded before the successful upload):** Hana requested direct publication to the existing `AhmedSadek9/Image-Classification-System` repository on `main`, without creating a new branch. The earlier proposed folder `Hana_Shared_Pipeline_QwenVL/` was superseded after Hana confirmed that the shared pipeline had already been uploaded. The new isolated publication folder is `Hana_QwenVL/`, with no new branch or pull request planned. Reuse the existing `Shared_Data_Pipeline/` folder without duplicating its loader modules, manifests, mappings, saved indices, audit files, or notebooks 01–03 (see Section 16.7). Clone or update the repository, verify the existing shared contract, add only `Hana_QwenVL/`, review staged paths, and commit and push to `main` without force. Preserve byte-exact protocol and selected-prompt files using folder-local `.gitattributes` rules; verify the existing shared manifest fingerprints without editing those files. Do not alter existing team folders or regenerate predictions. Exclude the virtual environment, raw dataset, model cache/weights, credentials and temporary files. Because the repository is public, confirm permission to publish dataset-derived images and metadata and review notebook outputs before uploading. At that historical planning checkpoint, publication, remote verification and final Qwen-VL delivery to Toqa were not yet confirmed.
 
-**Planned GitHub layout (publication not yet performed):**
+**GitHub layout (planned and subsequently published as verified below):**
 
 ```text
 Image-Classification-System/
@@ -1293,8 +1295,31 @@ Image-Classification-System/
         └── Hana_Final_Technical_Report.pdf
 ```
 
-The planned publication includes the Qwen-VL notebooks and reviewed exports, the report and documentation, and relevant environment files, subject to the public-repository permission and privacy checks above. It excludes the original images, pretrained weights, virtual environment, shared pipeline and previously uploaded audit/preparation artifacts. The existing folder name and contents must be confirmed from the clone before publication. The complete local workspace layout in Section 3 is retained for reproducibility.
+The historical publication plan included the Qwen-VL notebooks and reviewed exports, the report and documentation, and relevant environment files, subject to the public-repository permission and privacy checks above. It excludes the original images, pretrained weights, virtual environment, shared pipeline and previously uploaded audit/preparation artifacts. The plan required confirmation of the existing folder name and contents from the clone before publication; these checks subsequently passed as documented below. The complete local workspace layout in Section 3 is retained for reproducibility.
 
+
+**Observed publication outcome — 15 December 2026 (Hana’s PowerShell/Git output):**
+
+| Verification | Observed result |
+|---|---|
+| Existing shared configuration and frozen fingerprints | Configuration equal; all seven artifact SHA-256 checks passed |
+| Shared loader source files | All three (`dataset.py`, `transforms.py`, `dataloaders.py`) identical after UTF-8 BOM and newline normalization; raw byte hashes differed |
+| Local submission folder | 34 files; 36.37 MiB (PowerShell size divided by 1MB) |
+| Staged scope | 34 new files, all under `Hana_QwenVL/`; no paths outside that folder |
+| Preliminary credential-pattern scan | No matching files reported by `git grep` (not an exhaustive privacy or secret audit) |
+| Publication commit | `2c088f9`; 34 files changed, 14,251 insertions |
+| Branch synchronization | `git pull --rebase origin main` succeeded; no conflicts |
+| Push | `d919d6f..2c088f9 main -> main`; 29.16 MiB transferred |
+| Remote-tracking tree verification | `git ls-tree -r --name-only origin/main -- Hana_QwenVL/` counted 34 files |
+| Final Git status | `HEAD`, `main`, `origin/main` and `origin/HEAD` at `2c088f9`; working tree clean |
+
+The initial publication succeeded without a new branch, pull request or force push. No existing team files were included in the commit. The full shared pipeline, raw images, model weights and virtual environment were not duplicated. Folder-local `.gitignore` and `.gitattributes` were included. The user-provided terminal output confirms publication and Git remote-tracking tree verification; this is not a separate browser-side inspection. Public distribution permission for dataset-derived images/metadata and a comprehensive privacy review were not independently confirmed in the supplied evidence. Final delivery to Toqa and teammate-side reproduction remain unconfirmed.
+
+- [Published folder](https://github.com/AhmedSadek9/Image-Classification-System/tree/main/Hana_QwenVL)
+- [Initial publication commit](https://github.com/AhmedSadek9/Image-Classification-System/commit/2c088f9)
+- [Individual technical report](https://github.com/AhmedSadek9/Image-Classification-System/blob/main/Hana_QwenVL/reports/Hana_Final_Technical_Report.pdf)
+
+The 34-file verification refers to the initial publication commit, before this documentation-only update. No inference, metrics, frozen protocol, source notebook or report changes were made for this editorial revision.
 
 ### 16.6 Pretrained checkpoint availability and submission scope
 
@@ -1308,6 +1333,6 @@ The supplied notebooks load the recorded revision and apply 4-bit NF4 quantizati
 
 ### 16.7 Reuse of the existing shared data pipeline
 
-Hana confirmed that the shared data pipeline had already been uploaded to the team repository. The new `Hana_QwenVL/` submission folder will not duplicate that pipeline, its audit artifacts, or the data-preparation notebooks that are already present. It will contain the Qwen-VL notebooks, result artifacts, individual report, README and relevant environment requirements. The existing team folder will remain unchanged. The local project layout documented earlier describes the workspace used for the experiments, not a requirement to duplicate its entire contents in the new GitHub folder.
+Hana confirmed that the shared data pipeline had already been uploaded to the team repository. The new `Hana_QwenVL/` submission folder did not duplicate that pipeline, its audit artifacts, or the data-preparation notebooks that are already present. It contains the Qwen-VL notebooks, result artifacts, individual report, README and relevant environment requirements. The existing team folder was left unchanged by Hana’s publication commit. The local project layout documented earlier describes the workspace used for the experiments, not a requirement to duplicate its entire contents in the new GitHub folder.
 
-**Reproduction prerequisite:** the executed Qwen-VL notebooks expect `shared/config.json`, the frozen shared manifests and mapping, `shared/dataset.py`, the original images under `data/raw/`, and `results/qwen_vl/` under one project root. For reproduction, first verify that the existing team pipeline matches the frozen v0.6.0 contract (including all seven SHA-256 fingerprints), then assemble these dependencies locally with the Qwen-VL notebooks and results. Local copies of shared files and raw images are runtime dependencies, not additional files to commit in the Qwen-VL folder. Run the notebooks from that assembled project root; do not regenerate the splits. The actual repository folder contents and fingerprint matches must be checked after cloning; this clarification does not claim that verification or the new GitHub upload has already occurred.
+**Reproduction prerequisite:** the executed Qwen-VL notebooks expect `shared/config.json`, the frozen shared manifests and mapping, `shared/dataset.py`, the original images under `data/raw/`, and `results/qwen_vl/` under one project root. For reproduction, first verify that the existing team pipeline matches the frozen v0.6.0 contract (including all seven SHA-256 fingerprints), then assemble these dependencies locally with the Qwen-VL notebooks and results. Local copies of shared files and raw images are runtime dependencies, not additional files to commit in the Qwen-VL folder. Run the notebooks from that assembled project root; do not regenerate the splits. The repository folder and fingerprint matches were verified after cloning, before the successful upload (Section 16.5). Future users should repeat the checks on their own clones.
