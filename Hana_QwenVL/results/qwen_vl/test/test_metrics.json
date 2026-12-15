@@ -1,0 +1,19 @@
+{
+  "status": "final_test_completed",
+  "test_protocol_hash": "e717e2e0f1645f2631f897df3e8e4438606d8a58126e93f46944a686463b06e2",
+  "validation_protocol_hash": "22f9b7ed838f0af5dd1368b448aa9f31964aaf969e81d3800a791abef8a77c56",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "prompt_type": "class_constrained",
+  "samples": 3712,
+  "correct": 1967,
+  "incorrect": 1745,
+  "accuracy": 0.5299030172413793,
+  "macro_f1": 0.3248212475484736,
+  "invalid_count": 8,
+  "invalid_rate": 0.0021551724137931034,
+  "mean_seconds": 1.1038335085398727,
+  "median_seconds": 0.8552872000000207,
+  "p95_seconds": 3.32548352,
+  "total_inference_seconds": 4097.429983700007
+}

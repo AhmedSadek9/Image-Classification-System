@@ -1,0 +1,17 @@
+split,image_id,prompt_type,true_class_id,true_label,raw_response,predicted_class_id,predicted_label,invalid,inference_seconds
+train,train/5/aa0ce867623242a485c99f.png,basic,5,tiger lily,Lilac,-1,INVALID,True,3.094286200001079
+train,train/5/aa0ce867623242a485c99f.png,class_constrained,5,tiger lily,tiger lily,5,tiger lily,False,3.8108034000033513
+train,train/74/4c4f52a6fadf7c96ee77b1.png,basic,74,thorn apple,Datura,-1,INVALID,True,2.512363900001219
+train,train/74/4c4f52a6fadf7c96ee77b1.png,class_constrained,74,thorn apple,moon orchid,6,moon orchid,False,3.106596699995862
+train,train/92/26fb4e1e14ebd487afdef8.png,basic,92,pink quill,Iris,67,iris,False,2.371825299996999
+train,train/92/26fb4e1e14ebd487afdef8.png,class_constrained,92,pink quill,purple coneflower,16,purple coneflower,False,3.297700299997814
+train,train/72/b466ea55990aaf491bb63f.png,basic,72,water lily,Lily,-1,INVALID,True,0.971012799993332
+train,train/72/b466ea55990aaf491bb63f.png,class_constrained,72,water lily,water lily,72,water lily,False,1.2620011000035447
+train,train/50/de616a0ac85d64443fcff1.png,basic,50,petunia,Petunia,50,petunia,False,0.849490099994
+train,train/50/de616a0ac85d64443fcff1.png,class_constrained,50,petunia,garden phlox,31,garden phlox,False,1.364001099995221
+train,train/51/634b1d9efc638cef8e42e4.png,basic,51,wild pansy,Pansy,-1,INVALID,True,0.8054227000029641
+train,train/51/634b1d9efc638cef8e42e4.png,class_constrained,51,wild pansy,wild pansy,51,wild pansy,False,1.1529881000024034
+train,train/6/8b717844772c3310a6edd5.png,basic,6,moon orchid,Orchid,-1,INVALID,True,1.0482064000025275
+train,train/6/8b717844772c3310a6edd5.png,class_constrained,6,moon orchid,moon orchid,6,moon orchid,False,1.283339800000249
+train,train/80/b25303f1923f6dd13022b6.png,basic,80,frangipani,Plumeria,-1,INVALID,True,0.7798958999992465
+train,train/80/b25303f1923f6dd13022b6.png,class_constrained,80,frangipani,globe-flower,15,globe-flower,False,1.4150070000032429

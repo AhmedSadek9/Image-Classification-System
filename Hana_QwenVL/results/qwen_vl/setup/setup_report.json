@@ -1,0 +1,54 @@
+{
+  "status": "training_only_smoke_test_completed",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "4.57.3",
+    "accelerate": "1.13.0",
+    "bitsandbytes": "0.49.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "python": "3.11.3",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "gpu_total_gib": 3.99951171875,
+  "seed": 42,
+  "quantization": "4-bit NF4, double quantization, FP16 compute",
+  "attention": "sdpa",
+  "device_map": {
+    "": "0"
+  },
+  "batch_size": 1,
+  "max_new_tokens": 24,
+  "do_sample": false,
+  "load_seconds_including_download_if_uncached": 2415.0741987,
+  "peak_load_allocated_gib": 1.5242586135864258,
+  "peak_inference_allocated_gib": 1.6190099716186523,
+  "peak_inference_reserved_gib": 1.7109375,
+  "smoke_summary": [
+    {
+      "prompt_type": "basic",
+      "samples": 8,
+      "mean_seconds": 1.554062912498921,
+      "median_seconds": 1.0096095999979298,
+      "invalid_count": 6
+    },
+    {
+      "prompt_type": "class_constrained",
+      "samples": 8,
+      "mean_seconds": 2.086554687500211,
+      "median_seconds": 1.389504049999232,
+      "invalid_count": 0
+    }
+  ],
+  "estimated_full_validation_hours": 2.576748234666052,
+  "estimated_test_hours_by_prompt": {
+    "basic": 1.6024115364433318,
+    "class_constrained": 2.1514697222224397
+  },
+  "timing_scope": "processor, transfer, generation, decoding; excludes file loading, warm-up and model loading",
+  "test_images_accessed": false,
+  "validation_images_accessed": false
+}

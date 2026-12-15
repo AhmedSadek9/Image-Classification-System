@@ -1,0 +1,12 @@
+{
+  "sessions": [
+    {
+      "gpu": "NVIDIA GeForce RTX 2050",
+      "load_seconds": 38.22465050000005,
+      "allocated_after_warmup_gib": 1.48008394241333,
+      "peak_allocated_gib": 1.6190099716186523,
+      "peak_reserved_gib": 1.701171875,
+      "saved_predictions": 3712
+    }
+  ]
+}

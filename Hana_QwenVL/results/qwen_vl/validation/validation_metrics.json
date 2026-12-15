@@ -1,0 +1,31 @@
+{
+  "protocol_hash": "22f9b7ed838f0af5dd1368b448aa9f31964aaf969e81d3800a791abef8a77c56",
+  "metrics": [
+    {
+      "prompt_type": "basic",
+      "samples": 2548,
+      "correct": 906,
+      "accuracy": 0.3555729984301413,
+      "macro_f1": 0.24506535743574573,
+      "invalid_count": 1207,
+      "invalid_rate": 0.47370486656200944,
+      "mean_seconds": 1.045953980847719,
+      "median_seconds": 0.961676750001061,
+      "p95_seconds": 1.9390542349970934,
+      "total_inference_seconds": 2665.0907431999876
+    },
+    {
+      "prompt_type": "class_constrained",
+      "samples": 2548,
+      "correct": 1327,
+      "accuracy": 0.5208006279434851,
+      "macro_f1": 0.31695318923589266,
+      "invalid_count": 4,
+      "invalid_rate": 0.0015698587127158557,
+      "mean_seconds": 1.2309628128336176,
+      "median_seconds": 1.103015549997508,
+      "p95_seconds": 2.161397095000576,
+      "total_inference_seconds": 3136.4932471000575
+    }
+  ]
+}

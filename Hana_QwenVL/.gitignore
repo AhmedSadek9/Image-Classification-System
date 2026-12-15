@@ -1,0 +1,36 @@
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# Local reproduction dependencies
+/shared/
+/data/
+
+# Model weights and caches
+.cache/
+huggingface/
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files and archives
+*.zip
+*.tmp
+*.log
+*.sqlite3-wal
+*.sqlite3-shm
+.DS_Store
+Thumbs.db

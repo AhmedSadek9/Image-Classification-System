@@ -1,0 +1,55 @@
+{
+  "count": 3712,
+  "image_order": "frozen test manifest order",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "prompt": "Identify the flower in this image. Choose exactly one flower name from the following allowed list. Return only that name, without numbering or explanation.\npink primrose\nhard-leaved pocket orchid\ncanterbury bells\nsweet pea\nwild geranium\ntiger lily\nmoon orchid\nbird of paradise\nmonkshood\nglobe thistle\nsnapdragon\ncolt's foot\nking protea\nspear thistle\nyellow iris\nglobe-flower\npurple coneflower\nperuvian lily\nballoon flower\ngiant white arum lily\nfire lily\npincushion flower\nfritillary\nred ginger\ngrape hyacinth\ncorn poppy\nprince of wales feathers\nstemless gentian\nartichoke\nsweet william\ncarnation\ngarden phlox\nlove in the mist\ncosmos\nalpine sea holly\nruby-lipped cattleya\ncape flower\ngreat masterwort\nsiam tulip\nlenten rose\nbarberton daisy\ndaffodil\nsword lily\npoinsettia\nbolero deep blue\nwallflower\nmarigold\nbuttercup\ndaisy\ncommon dandelion\npetunia\nwild pansy\nprimula\nsunflower\nlilac hibiscus\nbishop of llandaff\ngaura\ngeranium\norange dahlia\npink-yellow dahlia\ncautleya spicata\njapanese anemone\nblack-eyed susan\nsilverbush\ncalifornian poppy\nosteospermum\nspring crocus\niris\nwindflower\ntree poppy\ngazania\nazalea\nwater lily\nrose\nthorn apple\nmorning glory\npassion flower\nlotus\ntoad lily\nanthurium\nfrangipani\nclematis\nhibiscus\ncolumbine\ndesert-rose\ntree mallow\nmagnolia\ncyclamen\nwatercress\ncanna lily\nhippeastrum\nbee balm\npink quill\nfoxglove\nbougainvillea\ncamellia\nmallow\nmexican petunia\nbromelia\nblanket flower\ntrumpet creeper\nblackberry lily\ncommon tulip\nwild rose",
+  "prompt_type": "class_constrained",
+  "protocol_version": "qwen-final-test-v1",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "selection_policy": "no further tuning",
+  "split": "test",
+  "validation_protocol": {
+    "attention": "sdpa",
+    "batch_size": 1,
+    "count": 2548,
+    "cuda": "12.8",
+    "do_sample": false,
+    "gpu": "NVIDIA GeForce RTX 2050",
+    "image_order": "manifest row order; alternate which prompt is first by row parity",
+    "max_new_tokens": 24,
+    "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "parser": "whole canonical label, casefold and whitespace normalization; otherwise -1",
+    "prompts": {
+      "basic": "Identify the flower in this image. Return only its flower name, without explanation.",
+      "class_constrained": "Identify the flower in this image. Choose exactly one flower name from the following allowed list. Return only that name, without numbering or explanation.\npink primrose\nhard-leaved pocket orchid\ncanterbury bells\nsweet pea\nwild geranium\ntiger lily\nmoon orchid\nbird of paradise\nmonkshood\nglobe thistle\nsnapdragon\ncolt's foot\nking protea\nspear thistle\nyellow iris\nglobe-flower\npurple coneflower\nperuvian lily\nballoon flower\ngiant white arum lily\nfire lily\npincushion flower\nfritillary\nred ginger\ngrape hyacinth\ncorn poppy\nprince of wales feathers\nstemless gentian\nartichoke\nsweet william\ncarnation\ngarden phlox\nlove in the mist\ncosmos\nalpine sea holly\nruby-lipped cattleya\ncape flower\ngreat masterwort\nsiam tulip\nlenten rose\nbarberton daisy\ndaffodil\nsword lily\npoinsettia\nbolero deep blue\nwallflower\nmarigold\nbuttercup\ndaisy\ncommon dandelion\npetunia\nwild pansy\nprimula\nsunflower\nlilac hibiscus\nbishop of llandaff\ngaura\ngeranium\norange dahlia\npink-yellow dahlia\ncautleya spicata\njapanese anemone\nblack-eyed susan\nsilverbush\ncalifornian poppy\nosteospermum\nspring crocus\niris\nwindflower\ntree poppy\ngazania\nazalea\nwater lily\nrose\nthorn apple\nmorning glory\npassion flower\nlotus\ntoad lily\nanthurium\nfrangipani\nclematis\nhibiscus\ncolumbine\ndesert-rose\ntree mallow\nmagnolia\ncyclamen\nwatercress\ncanna lily\nhippeastrum\nbee balm\npink quill\nfoxglove\nbougainvillea\ncamellia\nmallow\nmexican petunia\nbromelia\nblanket flower\ntrumpet creeper\nblackberry lily\ncommon tulip\nwild rose"
+    },
+    "protocol_version": "qwen-validation-v1",
+    "python": "3.11.3",
+    "quantization": "4-bit NF4, double quantization, FP16 compute",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "seed": 42,
+    "selection_rule": "highest accuracy, then highest macro F1 over 104 classes, then lowest invalid count, then basic",
+    "split": "val",
+    "split_sha256": {
+      "class_to_idx.json": "30f135b5b918ffa33c3ae81d1b1904ee0fdeb3ba6727cb3bb2bb53945c5bbe00",
+      "idx_to_class.json": "d556fe52bb0104583b7c7907121df452256193677bf19918006dde476302f6ea",
+      "test.csv": "5d9b4e38cddbe8d9fa814874e8d5fcfb5de3aa4f27251d2efd93c6d8361d7972",
+      "train.csv": "d9625ebac585e881a884a0a4d80eca3d79d5e268a44c4ea983a3048e40721d0d",
+      "train_indices.npy": "35fd7e4af5e694cd2776fa091fd0f2eb664abd68e0859ac68fe5ca42b428bb77",
+      "val.csv": "9c0916bfab2a972726dcb7bf1d9497a5b1274db51776afeee1f60c10be40787b",
+      "val_indices.npy": "ab6d360538d08274af004610c484fc87f87fea3b74bd34e126739b05a5ce693d"
+    },
+    "timing_scope": "processor, transfer, generation, decoding; excludes image file reading, warm-up and model load",
+    "use_cache": true,
+    "versions": {
+      "accelerate": "1.13.0",
+      "bitsandbytes": "0.49.2",
+      "huggingface-hub": "0.36.2",
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "4.57.3"
+    }
+  },
+  "validation_protocol_hash": "22f9b7ed838f0af5dd1368b448aa9f31964aaf969e81d3800a791abef8a77c56",
+  "validation_selection_sha256": "c66198132ba81620d7d4393340c7d687d0cc34551dfaa6a2a2438369665e0015"
+}
