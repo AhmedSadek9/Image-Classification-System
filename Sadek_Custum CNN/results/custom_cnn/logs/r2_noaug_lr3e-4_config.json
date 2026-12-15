@@ -1,0 +1,13 @@
+{
+  "run_name": "r2_noaug_lr3e-4",
+  "lr": 0.0003,
+  "dropout": 0.3,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "augment": false,
+  "epochs": 30,
+  "batch_size": 32,
+  "image_size": 160,
+  "seed": 42,
+  "optimizer": "AdamW+OneCycleLR"
+}

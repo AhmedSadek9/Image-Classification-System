@@ -1,0 +1,13 @@
+{
+  "run_name": "r5_best_dropout0.5",
+  "lr": 0.001,
+  "dropout": 0.5,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "augment": true,
+  "epochs": 30,
+  "batch_size": 32,
+  "image_size": 160,
+  "seed": 42,
+  "optimizer": "AdamW+OneCycleLR"
+}
