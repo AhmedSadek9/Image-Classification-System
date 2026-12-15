@@ -1,0 +1,22 @@
+{
+  "model": "CustomCNN",
+  "run": "r3_aug_lr1e-3",
+  "config": {
+    "run_name": "r3_aug_lr1e-3",
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "augment": true,
+    "epochs": 30,
+    "batch_size": 32,
+    "image_size": 160,
+    "seed": 42,
+    "optimizer": "AdamW+OneCycleLR"
+  },
+  "test_accuracy": 0.822198275862069,
+  "test_macro_f1": 0.8016722726654423,
+  "inference_ms_per_image": 1.026778286642568,
+  "num_test": 3712,
+  "params": 4767560
+}
