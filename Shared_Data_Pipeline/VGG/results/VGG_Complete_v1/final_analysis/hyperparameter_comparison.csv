@@ -1,0 +1,4 @@
+experiment,frozen_learning_rate,fine_tuning_initial_lr,dropout,frozen_epochs,fine_tuning_epochs,best_epoch,train_accuracy,val_accuracy,val_macro_f1,val_loss,checkpoint,accuracy_gap,selected
+EXP01_Baseline,0.001,0.0001,0.5,15,39,32,0.9915611814345991,0.8885400313971743,0.8795624236018187,0.7853344704610774,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/best_model.pth,0.10302115003742485,True
+EXP03_LowerDropout,0.001,0.0001,0.3,15,30,23,0.9956824649200274,0.8814756671899528,0.871676065768779,0.9231246383729124,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/best_model.pth,0.11420679773007458,False
+EXP02_LowerLR,0.0001,1e-05,0.5,15,40,40,0.8982435482288293,0.8551805337519623,0.8229967169311835,0.6033895831771511,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/best_model.pth,0.043063014476867,False

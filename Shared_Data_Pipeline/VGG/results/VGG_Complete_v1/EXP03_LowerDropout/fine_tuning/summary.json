@@ -1,0 +1,16 @@
+{
+  "experiment": "EXP03_LowerDropout",
+  "stage": "fine_tuning",
+  "initial_lr": 0.0001,
+  "dropout": 0.3,
+  "completed_epochs": 30,
+  "best_epoch": 23,
+  "best_val_accuracy": 0.8814756671899528,
+  "best_val_macro_f1": 0.871676065768779,
+  "best_val_loss": 0.9231246383729124,
+  "total_training_seconds": 3155.6856727420054,
+  "total_validation_seconds": 515.0194897099936,
+  "checkpoint": "/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/best_model.pth",
+  "checkpoint_sha256": "ae9adf8ae788b02e7ee8ebfd894706a6f9a452dc2546027cce799e5d8f9cfbd4",
+  "stop_reason": "early_stopping"
+}

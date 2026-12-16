@@ -1,0 +1,18 @@
+{
+  "model": "VGG16",
+  "selected_experiment": "EXP01_Baseline",
+  "best_epoch": 32,
+  "num_classes": 104,
+  "test_samples": 3712,
+  "test_loss": 0.7463517656937695,
+  "test_accuracy": 0.8884698275862069,
+  "test_macro_precision": 0.9002915888034007,
+  "test_macro_recall": 0.8661228171264034,
+  "test_macro_f1": 0.875699395792997,
+  "correct_predictions": 3298,
+  "incorrect_predictions": 414,
+  "total_test_time_seconds": 35.80084580500079,
+  "evaluation_precision": "FP32",
+  "test_augmentation": false,
+  "checkpoint_sha256": "569acc65563ec90ffbb753430dc62256433e629fe0d21baecd45948c6bf3a161"
+}

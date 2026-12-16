@@ -1,0 +1,155 @@
+experiment,stage,epoch,checkpoint,file_size_bytes,file_size_mb,status
+EXP01_Baseline,Frozen Backbone,1,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_01.pth,59514245,56.75720691680908,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,2,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_02.pth,59514565,56.75751209259033,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,3,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_03.pth,59514821,56.75775623321533,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,4,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_04.pth,59515141,56.75806140899658,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,5,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_05.pth,59515397,56.75830554962158,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,6,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_06.pth,59515653,56.75854969024658,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,7,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_07.pth,59515973,56.75885486602783,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,8,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_08.pth,59516229,56.75909900665283,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,9,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_09.pth,59516549,56.75940418243408,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,10,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_10.pth,59516805,56.75964832305908,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,11,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_11.pth,59517061,56.75989246368408,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,12,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_12.pth,59517381,56.76019763946533,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,13,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_13.pth,59517637,56.76044178009033,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,14,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_14.pth,59517957,56.76074695587158,PRESENT_NONEMPTY
+EXP01_Baseline,Frozen Backbone,15,/content/drive/MyDrive/VGG_Results/EXP01_Baseline_15Frozen/checkpoints/epoch_15.pth,59518213,56.76099109649658,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,1,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_01.pth,116152321,110.77148532867432,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,2,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_02.pth,116152449,110.77160739898682,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,3,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_03.pth,116152641,110.77179050445557,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,4,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_04.pth,116152769,110.77191257476807,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,5,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_05.pth,116152897,110.77203464508057,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,6,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_06.pth,116153089,110.77221775054932,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,7,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_07.pth,116153217,110.77233982086182,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,8,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_08.pth,116153345,110.77246189117432,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,9,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_09.pth,116153537,110.77264499664307,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,10,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_10.pth,116153665,110.77276706695557,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,11,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_11.pth,116153857,110.77295017242432,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,12,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_12.pth,116153985,110.77307224273682,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,13,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_13.pth,116154113,110.77319431304932,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,14,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_14.pth,116154305,110.77337741851807,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,15,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_15.pth,116154433,110.77349948883057,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,16,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_16.pth,116154561,110.77362155914307,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,17,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_17.pth,116154753,110.77380466461182,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,18,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_18.pth,116154881,110.77392673492432,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,19,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_19.pth,116155073,110.77410984039307,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,20,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_20.pth,116155201,110.77423191070557,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,21,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_21.pth,116155329,110.77435398101807,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,22,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_22.pth,116155521,110.77453708648682,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,23,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_23.pth,116155649,110.77465915679932,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,24,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_24.pth,116155777,110.77478122711182,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,25,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_25.pth,116155969,110.77496433258057,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,26,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_26.pth,116156097,110.77508640289307,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,27,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_27.pth,116156289,110.77526950836182,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,28,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_28.pth,116156417,110.77539157867432,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,29,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_29.pth,116156545,110.77551364898682,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,30,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_30.pth,116156737,110.77569675445557,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,31,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_31.pth,116156865,110.77581882476807,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,32,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_32.pth,116156993,110.77594089508057,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,33,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_33.pth,116157185,110.77612400054932,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,34,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_34.pth,116157313,110.77624607086182,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,35,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_35.pth,116157505,110.77642917633057,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,36,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_36.pth,116157633,110.77655124664307,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,37,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_37.pth,116157761,110.77667331695557,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,38,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_38.pth,116157953,110.77685642242432,PRESENT_NONEMPTY
+EXP01_Baseline,Fine-Tuning,39,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/epoch_39.pth,116158081,110.77697849273682,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,1,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_01.pth,59512517,56.75555896759033,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,2,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_02.pth,59512837,56.75586414337158,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,3,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_03.pth,59513093,56.75610828399658,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,4,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_04.pth,59513413,56.75641345977783,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,5,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_05.pth,59513669,56.75665760040283,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,6,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_06.pth,59513925,56.75690174102783,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,7,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_07.pth,59514245,56.75720691680908,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,8,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_08.pth,59514501,56.75745105743408,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,9,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_09.pth,59514821,56.75775623321533,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,10,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_10.pth,59515077,56.75800037384033,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,11,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_11.pth,59515333,56.75824451446533,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,12,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_12.pth,59515653,56.75854969024658,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,13,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_13.pth,59515909,56.75879383087158,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,14,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_14.pth,59516229,56.75909900665283,PRESENT_NONEMPTY
+EXP02_LowerLR,Frozen Backbone,15,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/epoch_15.pth,59516485,56.75934314727783,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,1,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_01.pth,116152553,110.77170658111572,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,2,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_02.pth,116152873,110.77201175689697,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,3,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_03.pth,116153193,110.77231693267822,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,4,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_04.pth,116153449,110.77256107330322,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,5,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_05.pth,116153769,110.77286624908447,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,6,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_06.pth,116154025,110.77311038970947,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,7,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_07.pth,116154345,110.77341556549072,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,8,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_08.pth,116154665,110.77372074127197,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,9,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_09.pth,116154921,110.77396488189697,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,10,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_10.pth,116155241,110.77427005767822,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,11,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_11.pth,116155561,110.77457523345947,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,12,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_12.pth,116155817,110.77481937408447,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,13,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_13.pth,116156137,110.77512454986572,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,14,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_14.pth,116156393,110.77536869049072,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,15,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_15.pth,116156713,110.77567386627197,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,16,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_16.pth,116157161,110.77610111236572,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,17,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_17.pth,116157417,110.77634525299072,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,18,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_18.pth,116157737,110.77665042877197,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,19,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_19.pth,116157993,110.77689456939697,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,20,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_20.pth,116158313,110.77719974517822,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,21,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_21.pth,116158633,110.77750492095947,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,22,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_22.pth,116158889,110.77774906158447,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,23,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_23.pth,116159209,110.77805423736572,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,24,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_24.pth,116159529,110.77835941314697,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,25,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_25.pth,116159785,110.77860355377197,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,26,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_26.pth,116160105,110.77890872955322,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,27,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_27.pth,116160361,110.77915287017822,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,28,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_28.pth,116160681,110.77945804595947,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,29,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_29.pth,116161001,110.77976322174072,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,30,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_30.pth,116161257,110.78000736236572,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,31,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_31.pth,116161577,110.78031253814697,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,32,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_32.pth,116161897,110.78061771392822,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,33,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_33.pth,116162153,110.78086185455322,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,34,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_34.pth,116162473,110.78116703033447,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,35,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_35.pth,116162729,110.78141117095947,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,36,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_36.pth,116163049,110.78171634674072,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,37,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_37.pth,116163369,110.78202152252197,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,38,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_38.pth,116163625,110.78226566314697,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,39,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_39.pth,116163945,110.78257083892822,PRESENT_NONEMPTY
+EXP02_LowerLR,Fine-Tuning,40,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/fine_tuning/checkpoints/epoch_40.pth,116164265,110.78287601470947,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,1,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_01.pth,59512517,56.75555896759033,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,2,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_02.pth,59512837,56.75586414337158,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,3,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_03.pth,59513093,56.75610828399658,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,4,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_04.pth,59513413,56.75641345977783,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,5,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_05.pth,59513669,56.75665760040283,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,6,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_06.pth,59513925,56.75690174102783,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,7,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_07.pth,59514245,56.75720691680908,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,8,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_08.pth,59514501,56.75745105743408,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,9,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_09.pth,59514821,56.75775623321533,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,10,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_10.pth,59515077,56.75800037384033,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,11,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_11.pth,59515333,56.75824451446533,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,12,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_12.pth,59515653,56.75854969024658,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,13,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_13.pth,59515909,56.75879383087158,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,14,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_14.pth,59516229,56.75909900665283,PRESENT_NONEMPTY
+EXP03_LowerDropout,Frozen Backbone,15,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/frozen_backbone/checkpoints/epoch_15.pth,59516485,56.75934314727783,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,1,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_01.pth,116152617,110.77176761627197,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,2,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_02.pth,116152873,110.77201175689697,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,3,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_03.pth,116153193,110.77231693267822,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,4,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_04.pth,116153513,110.77262210845947,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,5,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_05.pth,116153769,110.77286624908447,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,6,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_06.pth,116154089,110.77317142486572,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,7,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_07.pth,116154345,110.77341556549072,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,8,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_08.pth,116154665,110.77372074127197,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,9,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_09.pth,116154985,110.77402591705322,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,10,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_10.pth,116155241,110.77427005767822,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,11,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_11.pth,116155561,110.77457523345947,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,12,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_12.pth,116155881,110.77488040924072,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,13,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_13.pth,116156137,110.77512454986572,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,14,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_14.pth,116156457,110.77542972564697,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,15,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_15.pth,116156713,110.77567386627197,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,16,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_16.pth,116157033,110.77597904205322,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,17,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_17.pth,116157353,110.77628421783447,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,18,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_18.pth,116157609,110.77652835845947,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,19,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_19.pth,116157929,110.77683353424072,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,20,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_20.pth,116158249,110.77713871002197,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,21,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_21.pth,116158505,110.77738285064697,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,22,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_22.pth,116158825,110.77768802642822,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,23,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_23.pth,116159081,110.77793216705322,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,24,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_24.pth,116159401,110.77823734283447,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,25,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_25.pth,116159721,110.77854251861572,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,26,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_26.pth,116159977,110.77878665924072,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,27,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_27.pth,116160297,110.77909183502197,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,28,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_28.pth,116160617,110.77939701080322,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,29,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_29.pth,116160873,110.77964115142822,PRESENT_NONEMPTY
+EXP03_LowerDropout,Fine-Tuning,30,/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP03_LowerDropout/fine_tuning/checkpoints/epoch_30.pth,116161193,110.77994632720947,PRESENT_NONEMPTY

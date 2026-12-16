@@ -1,0 +1,50 @@
+{
+  "experiment": "EXP01_Baseline_15Frozen",
+  "model": "VGG16",
+  "weights": "IMAGENET1K_V1",
+  "stage": "frozen_backbone",
+  "architecture": "VGG16 features + GAP + Dropout + Linear(512,104)",
+  "num_classes": 104,
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 32,
+  "dropout": 0.5,
+  "num_workers": 0,
+  "pin_memory": true,
+  "learning_rate": 0.001,
+  "epochs": 15,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "normalization": "imagenet",
+  "train_augmentation": true,
+  "validation_augmentation": false,
+  "test_augmentation": false,
+  "mixed_precision": true,
+  "selection_metric": "validation_macro_f1",
+  "trainable_parameters": 53352,
+  "epoch_seed_policy": "seed + epoch - 1",
+  "dataset_counts": {
+    "train": 10191,
+    "val": 2548,
+    "test": 3712
+  },
+  "split_sha256": {
+    "train.csv": "d9625ebac585e881a884a0a4d80eca3d79d5e268a44c4ea983a3048e40721d0d",
+    "val.csv": "9c0916bfab2a972726dcb7bf1d9497a5b1274db51776afeee1f60c10be40787b",
+    "test.csv": "5d9b4e38cddbe8d9fa814874e8d5fcfb5de3aa4f27251d2efd93c6d8361d7972",
+    "class_to_idx.json": "30f135b5b918ffa33c3ae81d1b1904ee0fdeb3ba6727cb3bb2bb53945c5bbe00",
+    "idx_to_class.json": "d556fe52bb0104583b7c7907121df452256193677bf19918006dde476302f6ea",
+    "train_indices.npy": "35fd7e4af5e694cd2776fa091fd0f2eb664abd68e0859ac68fe5ca42b428bb77",
+    "val_indices.npy": "ab6d360538d08274af004610c484fc87f87fea3b74bd34e126739b05a5ce693d"
+  },
+  "planned_fine_tuning": {
+    "max_epochs": 40,
+    "learning_rate": 0.0001,
+    "unfreeze_block": 5,
+    "early_stopping_patience": 7,
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_patience": 3,
+    "scheduler_factor": 0.5,
+    "min_learning_rate": 1e-07
+  }
+}

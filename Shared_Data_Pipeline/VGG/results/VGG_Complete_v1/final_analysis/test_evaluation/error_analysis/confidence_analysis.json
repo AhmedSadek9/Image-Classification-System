@@ -1,0 +1,12 @@
+{
+  "total_test_samples": 3712,
+  "correct_predictions": 3298,
+  "incorrect_predictions": 414,
+  "error_rate": 0.11153017241379311,
+  "mean_correct_confidence": 0.9808404682656154,
+  "mean_incorrect_confidence": 0.7950552246376811,
+  "incorrect_confidence_above_90": 183,
+  "incorrect_confidence_above_95": 139,
+  "incorrect_confidence_above_99": 75,
+  "high_confidence_error_ratio": 0.4420289855072464
+}

@@ -1,0 +1,13 @@
+image_id,true_label,predicted_label,confidence,correct,actual_class,predicted_class
+test/94/4abb66dda111204136c4bc.png,94,45,1.0,False,bougainvillea,wallflower
+test/87/109aa43a58a9795550436f.png,87,102,1.0,False,cyclamen,common tulip
+test/50/8cd10523aefceb6f3d073a.png,50,75,1.0,False,petunia,morning glory
+test/70/881661fa71e8d8c7b3168f.png,70,48,1.0,False,gazania,daisy
+test/70/69d131b826e718c620bc50.png,70,48,1.0,False,gazania,daisy
+test/79/0f329a5301b83178717f44.png,79,87,0.9999999,False,anthurium,cyclamen
+test/68/9387f283e52a1d5e6472cd.png,68,61,0.9999987,False,windflower,japanese anemone
+test/14/ae2cbd965cc30b9f217a71.png,14,67,0.9999964,False,yellow iris,iris
+test/41/909763bacded66af71570e.png,41,102,0.99999595,False,daffodil,common tulip
+test/67/64ad03e64a83bac9ad5647.png,67,103,0.99999523,False,iris,wild rose
+test/103/c56f0df51e0662c7fb914f.png,103,4,0.9999944,False,wild rose,wild geranium
+test/67/81b815980ce40c590cde8c.png,67,14,0.99999285,False,iris,yellow iris

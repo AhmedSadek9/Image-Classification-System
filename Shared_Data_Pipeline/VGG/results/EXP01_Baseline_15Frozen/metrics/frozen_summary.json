@@ -1,0 +1,12 @@
+{
+  "experiment": "EXP01_Baseline_15Frozen",
+  "stage": "frozen_backbone",
+  "completed_epochs": 15,
+  "best_epoch": 15,
+  "best_val_accuracy": 0.7370486656200942,
+  "best_val_macro_f1": 0.7238911486322517,
+  "best_val_loss": 1.09997331253962,
+  "total_training_seconds": 1528.5129557809998,
+  "total_validation_seconds": 251.92363911699942,
+  "test_evaluated": false
+}

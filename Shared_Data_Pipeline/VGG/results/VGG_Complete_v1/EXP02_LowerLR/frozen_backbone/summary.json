@@ -1,0 +1,16 @@
+{
+  "experiment": "EXP02_LowerLR",
+  "stage": "frozen_backbone",
+  "initial_lr": 0.0001,
+  "dropout": 0.5,
+  "completed_epochs": 15,
+  "best_epoch": 15,
+  "best_val_accuracy": 0.5439560439560439,
+  "best_val_macro_f1": 0.3643388759355248,
+  "best_val_loss": 2.223939045070666,
+  "total_training_seconds": 1551.4766909749997,
+  "total_validation_seconds": 254.0937104249997,
+  "checkpoint": "/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP02_LowerLR/frozen_backbone/checkpoints/best_model.pth",
+  "checkpoint_sha256": "a873dc65be8b68ee227a79e835ca089c7e1f9b2af04da3affcdedbf29ef3cd7e",
+  "stop_reason": "epoch_budget"
+}
