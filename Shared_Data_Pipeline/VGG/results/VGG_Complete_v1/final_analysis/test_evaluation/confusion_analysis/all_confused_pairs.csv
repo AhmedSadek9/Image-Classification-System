@@ -1,0 +1,320 @@
+actual_class_id,actual_class,predicted_class_id,predicted_class,error_count,actual_class_support,error_rate
+73,rose,102,common tulip,5,134,0.03731343283582089
+68,windflower,4,wild geranium,5,76,0.06578947368421052
+0,pink primrose,4,wild geranium,5,79,0.06329113924050633
+51,wild pansy,4,wild geranium,4,30,0.13333333333333333
+103,wild rose,45,wallflower,4,216,0.018518518518518517
+24,grape hyacinth,67,iris,4,24,0.16666666666666666
+10,snapdragon,73,rose,4,40,0.1
+95,camellia,73,rose,4,37,0.10810810810810811
+103,wild rose,68,windflower,3,216,0.013888888888888888
+103,wild rose,4,wild geranium,3,216,0.013888888888888888
+14,yellow iris,67,iris,3,66,0.045454545454545456
+53,sunflower,62,black-eyed susan,3,134,0.022388059701492536
+18,balloon flower,75,morning glory,3,26,0.11538461538461539
+28,artichoke,13,spear thistle,3,34,0.08823529411764706
+56,gaura,4,wild geranium,3,26,0.11538461538461539
+82,hibiscus,96,mallow,3,39,0.07692307692307693
+43,poinsettia,73,rose,3,32,0.09375
+42,sword lily,67,iris,3,18,0.16666666666666666
+68,windflower,61,japanese anemone,3,76,0.039473684210526314
+82,hibiscus,50,petunia,3,39,0.07692307692307693
+71,azalea,73,rose,2,40,0.05
+73,rose,53,sunflower,2,134,0.014925373134328358
+48,daisy,21,pincushion flower,2,123,0.016260162601626018
+95,camellia,96,mallow,2,37,0.05405405405405406
+102,common tulip,103,wild rose,2,114,0.017543859649122806
+74,thorn apple,103,wild rose,2,36,0.05555555555555555
+50,petunia,75,morning glory,2,58,0.034482758620689655
+102,common tulip,53,sunflower,2,114,0.017543859649122806
+74,thorn apple,75,morning glory,2,36,0.05555555555555555
+94,bougainvillea,71,azalea,2,38,0.05263157894736842
+29,sweet william,73,rose,2,32,0.0625
+73,rose,21,pincushion flower,2,134,0.014925373134328358
+102,common tulip,5,tiger lily,2,114,0.017543859649122806
+49,common dandelion,48,daisy,2,164,0.012195121951219513
+48,daisy,46,marigold,2,123,0.016260162601626018
+49,common dandelion,47,buttercup,2,164,0.012195121951219513
+28,artichoke,9,globe thistle,2,34,0.058823529411764705
+48,daisy,49,common dandelion,2,123,0.016260162601626018
+89,canna lily,45,wallflower,2,13,0.15384615384615385
+4,wild geranium,103,wild rose,2,205,0.00975609756097561
+83,columbine,67,iris,2,33,0.06060606060606061
+42,sword lily,100,trumpet creeper,2,18,0.1111111111111111
+77,lotus,72,water lily,2,41,0.04878048780487805
+67,iris,14,yellow iris,2,228,0.008771929824561403
+10,snapdragon,45,wallflower,2,40,0.05
+68,windflower,48,daisy,2,76,0.02631578947368421
+87,cyclamen,73,rose,2,43,0.046511627906976744
+62,black-eyed susan,53,sunflower,2,27,0.07407407407407407
+18,balloon flower,83,columbine,2,26,0.07692307692307693
+0,pink primrose,96,mallow,2,79,0.02531645569620253
+53,sunflower,68,windflower,2,134,0.014925373134328358
+18,balloon flower,67,iris,2,26,0.07692307692307693
+53,sunflower,49,common dandelion,2,134,0.014925373134328358
+45,wallflower,41,daffodil,2,50,0.04
+41,daffodil,47,buttercup,2,28,0.07142857142857142
+79,anthurium,87,cyclamen,2,34,0.058823529411764705
+70,gazania,48,daisy,2,30,0.06666666666666667
+87,cyclamen,102,common tulip,2,43,0.046511627906976744
+45,wallflower,21,pincushion flower,2,50,0.04
+39,lenten rose,83,columbine,2,21,0.09523809523809523
+52,primula,41,daffodil,2,33,0.06060606060606061
+52,primula,47,buttercup,2,33,0.06060606060606061
+87,cyclamen,3,sweet pea,2,43,0.046511627906976744
+52,primula,45,wallflower,2,33,0.06060606060606061
+75,morning glory,13,spear thistle,1,89,0.011235955056179775
+77,lotus,47,buttercup,1,41,0.024390243902439025
+77,lotus,18,balloon flower,1,41,0.024390243902439025
+73,rose,95,camellia,1,134,0.007462686567164179
+77,lotus,10,snapdragon,1,41,0.024390243902439025
+75,morning glory,4,wild geranium,1,89,0.011235955056179775
+73,rose,103,wild rose,1,134,0.007462686567164179
+74,thorn apple,86,magnolia,1,36,0.027777777777777776
+75,morning glory,103,wild rose,1,89,0.011235955056179775
+75,morning glory,94,bougainvillea,1,89,0.011235955056179775
+74,thorn apple,14,yellow iris,1,36,0.027777777777777776
+74,thorn apple,67,iris,1,36,0.027777777777777776
+75,morning glory,74,thorn apple,1,89,0.011235955056179775
+67,iris,82,hibiscus,1,228,0.0043859649122807015
+67,iris,102,common tulip,1,228,0.0043859649122807015
+67,iris,103,wild rose,1,228,0.0043859649122807015
+68,windflower,0,pink primrose,1,76,0.013157894736842105
+68,windflower,103,wild rose,1,76,0.013157894736842105
+69,tree poppy,86,magnolia,1,27,0.037037037037037035
+70,gazania,4,wild geranium,1,30,0.03333333333333333
+70,gazania,29,sweet william,1,30,0.03333333333333333
+70,gazania,40,barberton daisy,1,30,0.03333333333333333
+70,gazania,46,marigold,1,30,0.03333333333333333
+70,gazania,53,sunflower,1,30,0.03333333333333333
+70,gazania,99,blanket flower,1,30,0.03333333333333333
+71,azalea,21,pincushion flower,1,40,0.025
+77,lotus,83,columbine,1,41,0.024390243902439025
+71,azalea,30,carnation,1,40,0.025
+71,azalea,57,geranium,1,40,0.025
+71,azalea,81,clematis,1,40,0.025
+71,azalea,94,bougainvillea,1,40,0.025
+71,azalea,103,wild rose,1,40,0.025
+72,water lily,48,daisy,1,49,0.02040816326530612
+72,water lily,67,iris,1,49,0.02040816326530612
+73,rose,8,monkshood,1,134,0.007462686567164179
+73,rose,28,artichoke,1,134,0.007462686567164179
+73,rose,29,sweet william,1,134,0.007462686567164179
+73,rose,30,carnation,1,134,0.007462686567164179
+73,rose,40,barberton daisy,1,134,0.007462686567164179
+73,rose,86,magnolia,1,134,0.007462686567164179
+71,azalea,24,grape hyacinth,1,40,0.025
+5,tiger lily,36,cape flower,1,25,0.04
+13,spear thistle,103,wild rose,1,77,0.012987012987012988
+13,spear thistle,53,sunflower,1,77,0.012987012987012988
+13,spear thistle,4,wild geranium,1,77,0.012987012987012988
+12,king protea,91,bee balm,1,27,0.037037037037037035
+12,king protea,48,daisy,1,27,0.037037037037037035
+12,king protea,41,daffodil,1,27,0.037037037037037035
+10,snapdragon,95,camellia,1,40,0.025
+80,frangipani,86,magnolia,1,45,0.022222222222222223
+103,wild rose,75,morning glory,1,216,0.004629629629629629
+103,wild rose,73,rose,1,216,0.004629629629629629
+103,wild rose,67,iris,1,216,0.004629629629629629
+103,wild rose,47,buttercup,1,216,0.004629629629629629
+102,common tulip,95,camellia,1,114,0.008771929824561403
+102,common tulip,87,cyclamen,1,114,0.008771929824561403
+102,common tulip,73,rose,1,114,0.008771929824561403
+102,common tulip,71,azalea,1,114,0.008771929824561403
+5,tiger lily,45,wallflower,1,25,0.04
+25,corn poppy,102,common tulip,1,24,0.041666666666666664
+25,corn poppy,82,hibiscus,1,24,0.041666666666666664
+25,corn poppy,5,tiger lily,1,24,0.041666666666666664
+24,grape hyacinth,21,pincushion flower,1,24,0.041666666666666664
+23,red ginger,95,camellia,1,6,0.16666666666666666
+23,red ginger,73,rose,1,6,0.16666666666666666
+21,pincushion flower,103,wild rose,1,28,0.03571428571428571
+21,pincushion flower,102,common tulip,1,28,0.03571428571428571
+15,globe-flower,47,buttercup,1,6,0.16666666666666666
+21,pincushion flower,30,carnation,1,28,0.03571428571428571
+21,pincushion flower,8,monkshood,1,28,0.03571428571428571
+21,pincushion flower,4,wild geranium,1,28,0.03571428571428571
+19,giant white arum lily,74,thorn apple,1,8,0.125
+18,balloon flower,74,thorn apple,1,26,0.038461538461538464
+17,peruvian lily,73,rose,1,14,0.07142857142857142
+17,peruvian lily,5,tiger lily,1,14,0.07142857142857142
+16,purple coneflower,55,bishop of llandaff,1,16,0.0625
+21,pincushion flower,83,columbine,1,28,0.03571428571428571
+81,clematis,90,hippeastrum,1,29,0.034482758620689655
+81,clematis,73,rose,1,29,0.034482758620689655
+81,clematis,10,snapdragon,1,29,0.034482758620689655
+81,clematis,5,tiger lily,1,29,0.034482758620689655
+81,clematis,4,wild geranium,1,29,0.034482758620689655
+67,iris,81,clematis,1,228,0.0043859649122807015
+80,frangipani,67,iris,1,45,0.022222222222222223
+80,frangipani,52,primula,1,45,0.022222222222222223
+102,common tulip,48,daisy,1,114,0.008771929824561403
+80,frangipani,6,moon orchid,1,45,0.022222222222222223
+79,anthurium,78,toad lily,1,34,0.029411764705882353
+79,anthurium,73,rose,1,34,0.029411764705882353
+79,anthurium,19,giant white arum lily,1,34,0.029411764705882353
+78,toad lily,101,blackberry lily,1,25,0.04
+78,toad lily,96,mallow,1,25,0.04
+78,toad lily,89,canna lily,1,25,0.04
+78,toad lily,83,columbine,1,25,0.04
+80,frangipani,41,daffodil,1,45,0.022222222222222223
+102,common tulip,31,garden phlox,1,114,0.008771929824561403
+102,common tulip,10,snapdragon,1,114,0.008771929824561403
+102,common tulip,8,monkshood,1,114,0.008771929824561403
+101,blackberry lily,5,tiger lily,1,7,0.14285714285714285
+100,trumpet creeper,45,wallflower,1,9,0.1111111111111111
+97,mexican petunia,67,iris,1,12,0.08333333333333333
+96,mallow,50,petunia,1,29,0.034482758620689655
+96,mallow,47,buttercup,1,29,0.034482758620689655
+81,clematis,91,bee balm,1,29,0.034482758620689655
+95,camellia,103,wild rose,1,37,0.02702702702702703
+95,camellia,87,cyclamen,1,37,0.02702702702702703
+95,camellia,86,magnolia,1,37,0.02702702702702703
+95,camellia,83,columbine,1,37,0.02702702702702703
+95,camellia,74,thorn apple,1,37,0.02702702702702703
+84,desert-rose,81,clematis,1,9,0.1111111111111111
+83,columbine,41,daffodil,1,33,0.030303030303030304
+82,hibiscus,29,sweet william,1,39,0.02564102564102564
+96,mallow,4,wild geranium,1,29,0.034482758620689655
+95,camellia,50,petunia,1,37,0.02702702702702703
+95,camellia,44,bolero deep blue,1,37,0.02702702702702703
+94,bougainvillea,102,common tulip,1,38,0.02631578947368421
+94,bougainvillea,73,rose,1,38,0.02631578947368421
+94,bougainvillea,52,primula,1,38,0.02631578947368421
+94,bougainvillea,45,wallflower,1,38,0.02631578947368421
+94,bougainvillea,4,wild geranium,1,38,0.02631578947368421
+53,sunflower,46,marigold,1,134,0.007462686567164179
+93,foxglove,67,iris,1,41,0.024390243902439025
+93,foxglove,14,yellow iris,1,41,0.024390243902439025
+93,foxglove,5,tiger lily,1,41,0.024390243902439025
+92,pink quill,97,mexican petunia,1,7,0.14285714285714285
+91,bee balm,96,mallow,1,32,0.03125
+91,bee balm,81,clematis,1,32,0.03125
+91,bee balm,37,great masterwort,1,32,0.03125
+91,bee balm,21,pincushion flower,1,32,0.03125
+93,foxglove,83,columbine,1,41,0.024390243902439025
+32,love in the mist,18,balloon flower,1,7,0.14285714285714285
+30,carnation,103,wild rose,1,31,0.03225806451612903
+30,carnation,95,camellia,1,31,0.03225806451612903
+30,carnation,90,hippeastrum,1,31,0.03225806451612903
+30,carnation,73,rose,1,31,0.03225806451612903
+30,carnation,50,petunia,1,31,0.03225806451612903
+30,carnation,46,marigold,1,31,0.03225806451612903
+30,carnation,21,pincushion flower,1,31,0.03225806451612903
+5,tiger lily,7,bird of paradise,1,25,0.04
+29,sweet william,102,common tulip,1,32,0.03125
+29,sweet william,82,hibiscus,1,32,0.03125
+29,sweet william,81,clematis,1,32,0.03125
+29,sweet william,52,primula,1,32,0.03125
+29,sweet william,50,petunia,1,32,0.03125
+28,artichoke,83,columbine,1,34,0.029411764705882353
+28,artichoke,68,windflower,1,34,0.029411764705882353
+28,artichoke,10,snapdragon,1,34,0.029411764705882353
+29,sweet william,103,wild rose,1,32,0.03125
+1,hard-leaved pocket orchid,39,lenten rose,1,7,0.14285714285714285
+0,pink primrose,103,wild rose,1,79,0.012658227848101266
+0,pink primrose,67,iris,1,79,0.012658227848101266
+0,pink primrose,54,lilac hibiscus,1,79,0.012658227848101266
+0,pink primrose,50,petunia,1,79,0.012658227848101266
+103,wild rose,78,toad lily,1,216,0.004629629629629629
+14,yellow iris,47,buttercup,1,66,0.015151515151515152
+96,mallow,10,snapdragon,1,29,0.034482758620689655
+90,hippeastrum,96,mallow,1,31,0.03225806451612903
+10,snapdragon,87,cyclamen,1,40,0.025
+10,snapdragon,52,primula,1,40,0.025
+9,globe thistle,49,common dandelion,1,24,0.041666666666666664
+9,globe thistle,21,pincushion flower,1,24,0.041666666666666664
+8,monkshood,18,balloon flower,1,25,0.04
+7,bird of paradise,46,marigold,1,31,0.03225806451612903
+7,bird of paradise,5,tiger lily,1,31,0.03225806451612903
+6,moon orchid,83,columbine,1,5,0.2
+27,stemless gentian,18,balloon flower,1,10,0.1
+90,hippeastrum,14,yellow iris,1,31,0.03225806451612903
+90,hippeastrum,10,snapdragon,1,31,0.03225806451612903
+88,watercress,82,hibiscus,1,28,0.03571428571428571
+5,tiger lily,47,buttercup,1,25,0.04
+87,cyclamen,71,azalea,1,43,0.023255813953488372
+86,magnolia,103,wild rose,1,35,0.02857142857142857
+86,magnolia,87,cyclamen,1,35,0.02857142857142857
+86,magnolia,77,lotus,1,35,0.02857142857142857
+2,canterbury bells,74,thorn apple,1,6,0.16666666666666666
+86,magnolia,68,windflower,1,35,0.02857142857142857
+4,wild geranium,67,iris,1,205,0.004878048780487805
+4,wild geranium,47,buttercup,1,205,0.004878048780487805
+3,sweet pea,92,pink quill,1,6,0.16666666666666666
+3,sweet pea,83,columbine,1,6,0.16666666666666666
+3,sweet pea,43,poinsettia,1,6,0.16666666666666666
+3,sweet pea,13,spear thistle,1,6,0.16666666666666666
+2,canterbury bells,103,wild rose,1,6,0.16666666666666666
+86,magnolia,73,rose,1,35,0.02857142857142857
+52,primula,29,sweet william,1,33,0.030303030303030304
+52,primula,4,wild geranium,1,33,0.030303030303030304
+51,wild pansy,103,wild rose,1,30,0.03333333333333333
+51,wild pansy,18,balloon flower,1,30,0.03333333333333333
+50,petunia,97,mexican petunia,1,58,0.017241379310344827
+50,petunia,96,mallow,1,58,0.017241379310344827
+50,petunia,95,camellia,1,58,0.017241379310344827
+32,love in the mist,91,bee balm,1,7,0.14285714285714285
+50,petunia,29,sweet william,1,58,0.017241379310344827
+50,petunia,2,canterbury bells,1,58,0.017241379310344827
+49,common dandelion,73,rose,1,164,0.006097560975609756
+49,common dandelion,9,globe thistle,1,164,0.006097560975609756
+48,daisy,102,common tulip,1,123,0.008130081300813009
+48,daisy,68,windflower,1,123,0.008130081300813009
+48,daisy,37,great masterwort,1,123,0.008130081300813009
+48,daisy,14,yellow iris,1,123,0.008130081300813009
+50,petunia,52,primula,1,58,0.017241379310344827
+67,iris,73,rose,1,228,0.0043859649122807015
+67,iris,68,windflower,1,228,0.0043859649122807015
+67,iris,41,daffodil,1,228,0.0043859649122807015
+67,iris,17,peruvian lily,1,228,0.0043859649122807015
+66,spring crocus,52,primula,1,6,0.16666666666666666
+63,silverbush,50,petunia,1,8,0.125
+62,black-eyed susan,70,gazania,1,27,0.037037037037037035
+62,black-eyed susan,46,marigold,1,27,0.037037037037037035
+52,primula,48,daisy,1,33,0.030303030303030304
+56,gaura,96,mallow,1,26,0.038461538461538464
+56,gaura,67,iris,1,26,0.038461538461538464
+5,tiger lily,73,rose,1,25,0.04
+53,sunflower,41,daffodil,1,134,0.007462686567164179
+53,sunflower,39,lenten rose,1,134,0.007462686567164179
+53,sunflower,14,yellow iris,1,134,0.007462686567164179
+52,primula,68,windflower,1,33,0.030303030303030304
+52,primula,67,iris,1,33,0.030303030303030304
+62,black-eyed susan,45,wallflower,1,27,0.037037037037037035
+42,sword lily,97,mexican petunia,1,18,0.05555555555555555
+42,sword lily,90,hippeastrum,1,18,0.05555555555555555
+42,sword lily,83,columbine,1,18,0.05555555555555555
+42,sword lily,73,rose,1,18,0.05555555555555555
+42,sword lily,52,primula,1,18,0.05555555555555555
+42,sword lily,41,daffodil,1,18,0.05555555555555555
+41,daffodil,102,common tulip,1,28,0.03571428571428571
+41,daffodil,53,sunflower,1,28,0.03571428571428571
+47,buttercup,102,common tulip,1,76,0.013157894736842105
+40,barberton daisy,46,marigold,1,18,0.05555555555555555
+39,lenten rose,52,primula,1,21,0.047619047619047616
+38,siam tulip,102,common tulip,1,5,0.2
+38,siam tulip,92,pink quill,1,5,0.2
+38,siam tulip,87,cyclamen,1,5,0.2
+38,siam tulip,31,garden phlox,1,5,0.2
+35,ruby-lipped cattleya,67,iris,1,11,0.09090909090909091
+33,cosmos,65,osteospermum,1,6,0.16666666666666666
+41,daffodil,14,yellow iris,1,28,0.03571428571428571
+47,buttercup,52,primula,1,76,0.013157894736842105
+47,buttercup,49,common dandelion,1,76,0.013157894736842105
+47,buttercup,46,marigold,1,76,0.013157894736842105
+47,buttercup,45,wallflower,1,76,0.013157894736842105
+47,buttercup,14,yellow iris,1,76,0.013157894736842105
+47,buttercup,4,wild geranium,1,76,0.013157894736842105
+46,marigold,73,rose,1,37,0.02702702702702703
+46,marigold,70,gazania,1,37,0.02702702702702703
+43,poinsettia,7,bird of paradise,1,32,0.03125
+45,wallflower,50,petunia,1,50,0.02
+45,wallflower,47,buttercup,1,50,0.02
+44,bolero deep blue,75,morning glory,1,5,0.2
+43,poinsettia,102,common tulip,1,32,0.03125
+43,poinsettia,74,thorn apple,1,32,0.03125
+43,poinsettia,70,gazania,1,32,0.03125
+43,poinsettia,52,primula,1,32,0.03125
+43,poinsettia,45,wallflower,1,32,0.03125
+45,wallflower,96,mallow,1,50,0.02

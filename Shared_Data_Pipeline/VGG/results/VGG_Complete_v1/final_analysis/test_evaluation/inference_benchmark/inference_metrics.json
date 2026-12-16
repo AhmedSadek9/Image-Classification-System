@@ -1,0 +1,27 @@
+{
+  "model": "VGG16",
+  "selected_experiment": "EXP01_Baseline",
+  "best_epoch": 32,
+  "device": "Tesla T4",
+  "precision": "FP32",
+  "timing_method": "CUDA Events",
+  "batch_size": 1,
+  "image_size": [
+    224,
+    224
+  ],
+  "warmup_runs": 20,
+  "measured_images": 100,
+  "sampling_seed": 42,
+  "mean_inference_ms": 7.551339507102966,
+  "median_inference_ms": 7.409744024276733,
+  "std_inference_ms": 1.0748901577137555,
+  "min_inference_ms": 6.187551975250244,
+  "max_inference_ms": 15.60416030883789,
+  "p95_inference_ms": 8.68055019378662,
+  "estimated_serial_images_per_second": 132.42683620030283,
+  "preprocessing_included": false,
+  "data_transfer_included": false,
+  "postprocessing_included": false,
+  "checkpoint_sha256": "569acc65563ec90ffbb753430dc62256433e629fe0d21baecd45948c6bf3a161"
+}

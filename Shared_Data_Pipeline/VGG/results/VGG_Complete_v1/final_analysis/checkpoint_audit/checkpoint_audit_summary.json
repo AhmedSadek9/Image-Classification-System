@@ -1,0 +1,16 @@
+{
+  "experiments": 3,
+  "training_stages": 6,
+  "expected_epoch_checkpoints": 154,
+  "available_epoch_checkpoints": 154,
+  "missing_checkpoints": 0,
+  "verified_best_checkpoints": 6,
+  "selected_experiment": "EXP01_Baseline",
+  "selected_epoch": 32,
+  "final_checkpoint": "/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/best_model.pth",
+  "final_checkpoint_sha256": "569acc65563ec90ffbb753430dc62256433e629fe0d21baecd45948c6bf3a161",
+  "final_checkpoint_hash_verified": true,
+  "individual_checkpoint_check": "existence_and_nonempty_size",
+  "test_used_for_model_selection": false,
+  "pilot_experiment_included": false
+}

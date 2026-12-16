@@ -1,0 +1,9 @@
+actual_class,predicted_class,possible_reason
+camellia,rose,"Similar petal shape, color and arrangement"
+wild rose,wild geranium,Similar pink petals and flower structure
+gazania,daisy,Similar radial petals and central disc
+daffodil,common tulip,Distant field view and limited flower detail
+poinsettia,rose,Complex background and distant viewpoint
+pincushion flower,columbine,Unusual viewing angle
+iris,wild rose,Non-flowering growth stage
+cyclamen,common tulip,Potential annotation issue requiring manual review

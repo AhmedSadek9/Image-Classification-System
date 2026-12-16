@@ -1,0 +1,16 @@
+actual_class_id,actual_class,predicted_class_id,predicted_class,error_count,actual_class_support,error_rate
+73,rose,102,common tulip,5,134,0.03731343283582089
+68,windflower,4,wild geranium,5,76,0.06578947368421052
+0,pink primrose,4,wild geranium,5,79,0.06329113924050633
+51,wild pansy,4,wild geranium,4,30,0.13333333333333333
+103,wild rose,45,wallflower,4,216,0.018518518518518517
+24,grape hyacinth,67,iris,4,24,0.16666666666666666
+10,snapdragon,73,rose,4,40,0.1
+95,camellia,73,rose,4,37,0.10810810810810811
+103,wild rose,68,windflower,3,216,0.013888888888888888
+103,wild rose,4,wild geranium,3,216,0.013888888888888888
+14,yellow iris,67,iris,3,66,0.045454545454545456
+53,sunflower,62,black-eyed susan,3,134,0.022388059701492536
+18,balloon flower,75,morning glory,3,26,0.11538461538461539
+28,artichoke,13,spear thistle,3,34,0.08823529411764706
+56,gaura,4,wild geranium,3,26,0.11538461538461539

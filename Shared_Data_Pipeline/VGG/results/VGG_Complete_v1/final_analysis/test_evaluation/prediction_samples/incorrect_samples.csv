@@ -1,0 +1,13 @@
+image_id,true_label,predicted_label,confidence,correct,actual_class,predicted_class
+test/94/00c53db4cc273b6bc3ad6f.png,94,52,0.8480701,False,bougainvillea,primula
+test/91/7971cfc1160b4fcd6695af.png,91,81,0.7920945,False,bee balm,clematis
+test/95/c39c88b75f3b8280622772.png,95,73,0.876519,False,camellia,rose
+test/103/15aa55a6a4f2a58b8fc187.png,103,45,0.9998536,False,wild rose,wallflower
+test/95/9515ae5f775e1809c158b8.png,95,83,0.9999924,False,camellia,columbine
+test/23/df3faed21c2785d5c82c5d.png,23,95,0.64276373,False,red ginger,camellia
+test/71/ffab520e018720075c9f61.png,71,21,0.83070517,False,azalea,pincushion flower
+test/43/dcc6de91f62c838831f2b4.png,43,73,0.99987364,False,poinsettia,rose
+test/29/2e05863211f99768204cbf.png,29,82,0.99886924,False,sweet william,hibiscus
+test/21/f77324cddc21a84f34fcea.png,21,83,0.4757225,False,pincushion flower,columbine
+test/41/52c280ef750bce3f34bbfa.png,41,47,0.95589733,False,daffodil,buttercup
+test/42/982a09abb02c8bc7d128d0.png,42,73,0.7344919,False,sword lily,rose

@@ -1,0 +1,7 @@
+{
+  "minimum_training_samples": 14,
+  "maximum_training_samples": 625,
+  "median_training_samples": 70.5,
+  "spearman_correlation": -0.08249737442641865,
+  "p_value": 0.40509088640024704
+}

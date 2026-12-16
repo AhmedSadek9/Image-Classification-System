@@ -1,0 +1,10 @@
+{
+    "selected_experiment": "EXP01_Baseline",
+    "best_epoch": 32,
+    "validation_accuracy": 0.8885400313971743,
+    "validation_macro_f1": 0.8795624236018187,
+    "checkpoint": "/content/drive/MyDrive/VGG_Results/VGG_Complete_v1/EXP01_Baseline/fine_tuning/checkpoints/best_model.pth",
+    "checkpoint_sha256": "569acc65563ec90ffbb753430dc62256433e629fe0d21baecd45948c6bf3a161",
+    "selection_metric": "validation_macro_f1",
+    "test_used_for_selection": false
+}
