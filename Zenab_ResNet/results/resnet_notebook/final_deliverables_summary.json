@@ -1,0 +1,12 @@
+{
+  "model": "ResNet50",
+  "selected_experiment": 5,
+  "selected_epoch": 24,
+  "total_experiments": 7,
+  "total_training_epochs": 87,
+  "required_files_verified": 35,
+  "figures_verified": 24,
+  "final_model_sha256": "76b5eebf517ad5cb8432ae29b04d1a9ca8b6493c779e4c9ba84aad5e03e18916",
+  "checkpoint_integrity": "PASSED",
+  "verification": "PASSED"
+}

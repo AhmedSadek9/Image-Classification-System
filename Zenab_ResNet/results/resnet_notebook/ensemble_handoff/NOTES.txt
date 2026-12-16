@@ -1,0 +1,71 @@
+RESNET50 - FINAL ENSEMBLE HANDOFF
+================================
+
+Architecture: ResNet50
+Pretrained weights: ImageNet V2
+Number of classes: 104
+Selected experiment: Experiment 5
+Selected run: extended_lr0.0003_do0.3
+Selected epoch: 24
+Dropout: 0.3
+Input image size: 224 x 224
+Normalization: ImageNet
+Evaluation augmentation: Disabled
+
+VALIDATION RESULTS
+------------------
+Images: 2548
+Accuracy: 91.5620%
+Macro F1-score: 89.8501%
+Probability matrix shape: (2548, 104)
+
+TEST RESULTS
+------------
+Images: 3712
+Accuracy: 92.9418%
+Macro F1-score: 93.0268%
+Probability matrix shape: (3712, 104)
+
+ENSEMBLE FILES
+--------------
+class_order.json
+
+resnet_val_image_ids.json
+resnet_val_labels.npy
+resnet_val_probabilities.npy
+
+resnet_test_image_ids.json
+resnet_test_labels.npy
+resnet_test_probabilities.npy
+
+ensemble_integrity_report.csv
+
+INTEGRATION REQUIREMENTS
+------------------------
+1. Align predictions using image identifiers.
+2. Verify identical class ordering across models.
+3. Verify matching ground-truth labels.
+4. Use validation probabilities for ensemble tuning.
+5. Freeze ensemble weights before test evaluation.
+6. Do not optimize ensemble weights using test data.
+
+The probability matrices contain softmax probabilities.
+Each row corresponds to one image.
+Each column corresponds to a class in class_order.json.
+
+FINAL MODEL
+-----------
+Checkpoint: ../best_model.pt
+Metadata: ../best.json
+
+SHA-256:
+76b5eebf517ad5cb8432ae29b04d1a9ca8b6493c779e4c9ba84aad5e03e18916
+
+VERIFICATION
+------------
+Ensemble integrity: PASSED
+Checkpoint integrity: PASSED
+Required files verified: 35
+Required figures verified: 24
+
+All model weights remain unchanged.

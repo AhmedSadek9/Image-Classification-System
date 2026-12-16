@@ -1,0 +1,36 @@
+category,file,exists,size_kb
+Model and Configuration,best.json,True,0.421875
+Model and Configuration,best_model.pt,True,92971.365234375
+Model and Configuration,training_config.json,True,0.9736328125
+Model and Configuration,runs/extended_lr0.0003_do0.3/extended_config.json,True,1.0927734375
+Training Results,experiment_log.csv,True,17.4423828125
+Training Results,run_comparison.csv,True,1.8916015625
+Training Results,regularization_diagnostics.csv,True,0.666015625
+Evaluation Results,validation_metrics.json,True,0.52734375
+Evaluation Results,test_metrics.json,True,0.509765625
+Evaluation Results,val_predictions.csv,True,193.142578125
+Evaluation Results,test_predictions.csv,True,277.7177734375
+Ensemble Handoff,ensemble_handoff/class_order.json,True,1.8857421875
+Ensemble Handoff,ensemble_handoff/resnet_val_image_ids.json,True,96.998046875
+Ensemble Handoff,ensemble_handoff/resnet_val_labels.npy,True,20.03125
+Ensemble Handoff,ensemble_handoff/resnet_val_probabilities.npy,True,1035.25
+Ensemble Handoff,ensemble_handoff/resnet_test_image_ids.json,True,137.6845703125
+Ensemble Handoff,ensemble_handoff/resnet_test_labels.npy,True,29.125
+Ensemble Handoff,ensemble_handoff/resnet_test_probabilities.npy,True,1508.125
+Ensemble Handoff,ensemble_handoff/ensemble_integrity_report.csv,True,0.271484375
+Error Analysis,error_analysis/test_confusion_matrix.csv,True,23.857421875
+Error Analysis,error_analysis/test_confusion_matrix_normalized.csv,True,48.814453125
+Error Analysis,error_analysis/test_classification_report.csv,True,6.1357421875
+Error Analysis,error_analysis/test_per_class_metrics.csv,True,7.8291015625
+Error Analysis,error_analysis/test_overall_metrics.json,True,0.376953125
+Error Analysis,error_analysis/top_15_classes.csv,True,0.6689453125
+Error Analysis,error_analysis/bottom_15_classes.csv,True,1.3408203125
+Error Analysis,error_analysis/class_performance_summary.json,True,0.251953125
+Error Analysis,error_analysis/all_confused_class_pairs.csv,True,11.1826171875
+Error Analysis,error_analysis/top_20_confused_class_pairs.csv,True,1.12890625
+Error Analysis,error_analysis/confidence_analysis.json,True,0.3427734375
+Error Analysis,error_analysis/all_incorrect_predictions.csv,True,21.9541015625
+Error Analysis,error_analysis/high_confidence_errors_95.csv,True,8.80859375
+Error Analysis,error_analysis/correct_prediction_examples.csv,True,1.017578125
+Error Analysis,error_analysis/incorrect_prediction_examples.csv,True,1.0888671875
+Error Analysis,error_analysis/highest_confidence_error_examples.csv,True,1.056640625

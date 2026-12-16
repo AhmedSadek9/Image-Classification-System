@@ -1,0 +1,68 @@
+{
+  "history": [
+    {
+      "run": "lr0.0001_do0",
+      "stage": "head",
+      "epoch": 1,
+      "ft_lr": 0.0001,
+      "dropout": 0.0,
+      "head_lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "train_loss": 2.1944538039391905,
+      "train_acc": 0.5432244136983613,
+      "val_loss": 1.3763607914444043,
+      "val_acc": 0.7201726844583988,
+      "epoch_time_s": 85.85200190544128,
+      "checkpoint": "C:\\Users\\Zenab\\Desktop\\Image-Classification-System-main\\Shared_Data_Pipeline\\results\\resnet\\runs\\lr0.0001_do0\\epoch_01.pt"
+    },
+    {
+      "run": "lr0.0001_do0",
+      "stage": "head",
+      "epoch": 2,
+      "ft_lr": 0.0001,
+      "dropout": 0.0,
+      "head_lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "train_loss": 1.0124325056198171,
+      "train_acc": 0.7988421155921892,
+      "val_loss": 1.0611144637387813,
+      "val_acc": 0.7660910518053375,
+      "epoch_time_s": 80.01534700393677,
+      "checkpoint": "C:\\Users\\Zenab\\Desktop\\Image-Classification-System-main\\Shared_Data_Pipeline\\results\\resnet\\runs\\lr0.0001_do0\\epoch_02.pt"
+    },
+    {
+      "run": "lr0.0001_do0",
+      "stage": "head",
+      "epoch": 3,
+      "ft_lr": 0.0001,
+      "dropout": 0.0,
+      "head_lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "train_loss": 0.7726619133665265,
+      "train_acc": 0.8513394171327642,
+      "val_loss": 0.9916793450455837,
+      "val_acc": 0.7794348508634223,
+      "epoch_time_s": 74.86418032646179,
+      "checkpoint": "C:\\Users\\Zenab\\Desktop\\Image-Classification-System-main\\Shared_Data_Pipeline\\results\\resnet\\runs\\lr0.0001_do0\\epoch_03.pt"
+    },
+    {
+      "run": "lr0.0001_do0",
+      "stage": "finetune",
+      "epoch": 4,
+      "ft_lr": 0.0001,
+      "dropout": 0.0,
+      "head_lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "train_loss": 0.5434048283260676,
+      "train_acc": 0.858796977725444,
+      "val_loss": 0.4699213074365253,
+      "val_acc": 0.8724489795918368,
+      "epoch_time_s": 168.64440822601318,
+      "checkpoint": "C:\\Users\\Zenab\\Desktop\\Image-Classification-System-main\\Shared_Data_Pipeline\\results\\resnet\\runs\\lr0.0001_do0\\epoch_04.pt"
+    }
+  ]
+}

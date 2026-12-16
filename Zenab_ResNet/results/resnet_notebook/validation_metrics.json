@@ -1,0 +1,14 @@
+{
+  "model": "resnet50",
+  "selected_run": "extended_lr0.0003_do0.3",
+  "selected_epoch": 24,
+  "selected_by": "validation accuracy (tie: lowest validation loss)",
+  "val_acc_of_checkpoint": 0.9156200941915228,
+  "validation_images": 2548,
+  "validation_accuracy": 0.9156200941915228,
+  "validation_macro_f1": 0.8985011484323671,
+  "inference_forward_ms_per_image": 1.8642392857157173,
+  "inference_total_s_forward_only": 4.750081700003648,
+  "inference_total_s_including_data_loading": 12.043537300000025,
+  "device": "cuda"
+}

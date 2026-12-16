@@ -1,0 +1,16 @@
+class_name,class_id,precision,recall,f1-score,support,correct,incorrect,error_rate
+corn poppy,25,1.0,1.0,1.0,24,24,0,0.0
+geranium,57,1.0,1.0,1.0,18,18,0,0.0
+pink-yellow dahlia,59,1.0,1.0,1.0,17,17,0,0.0
+colt's foot,11,1.0,1.0,1.0,13,13,0,0.0
+lilac hibiscus,54,1.0,1.0,1.0,11,11,0,0.0
+orange dahlia,58,1.0,1.0,1.0,10,10,0,0.0
+osteospermum,65,1.0,1.0,1.0,9,9,0,0.0
+tree mallow,85,1.0,1.0,1.0,9,9,0,0.0
+trumpet creeper,100,1.0,1.0,1.0,9,9,0,0.0
+great masterwort,37,1.0,1.0,1.0,8,8,0,0.0
+cautleya spicata,60,1.0,1.0,1.0,8,8,0,0.0
+silverbush,63,1.0,1.0,1.0,8,8,0,0.0
+pink quill,92,1.0,1.0,1.0,7,7,0,0.0
+fire lily,20,1.0,1.0,1.0,6,6,0,0.0
+red ginger,23,1.0,1.0,1.0,6,6,0,0.0

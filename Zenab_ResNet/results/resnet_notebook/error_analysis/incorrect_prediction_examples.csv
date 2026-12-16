@@ -1,0 +1,13 @@
+image_id,true_id,pred_id,true_name,pred_name,confidence,correct,is_correct
+test/102/69ab79726d8aabb7fff9e7.png,102,98,common tulip,bromelia,0.9173194,False,False
+test/86/dd64d2d25b76940d9c61c7.png,86,1,magnolia,hard-leaved pocket orchid,0.7713061,False,False
+test/79/0427638fb80bc81e2f42a1.png,79,19,anthurium,giant white arum lily,0.9999976,False,False
+test/73/3d6b3860bdacd8ceb28d2f.png,73,95,rose,camellia,0.68582237,False,False
+test/43/0b10788c0d45ce3ef51bc7.png,43,91,poinsettia,bee balm,0.8945025,False,False
+test/68/230b6e864072a1c9f3d0cc.png,68,103,windflower,wild rose,0.9365343,False,False
+test/73/a76deea9402bf5d14e5e9f.png,73,77,rose,lotus,0.9974389,False,False
+test/103/a7478a9e3eb8be037a6cc7.png,103,68,wild rose,windflower,0.98761415,False,False
+test/4/4bbe5adad7779acae4a99d.png,4,103,wild geranium,wild rose,0.9893277,False,False
+test/53/39190512f271b47f8481f4.png,53,49,sunflower,common dandelion,0.47688857,False,False
+test/14/262b28f75c7bf5000b9877.png,14,67,yellow iris,iris,0.6947683,False,False
+test/94/1e5f093366f1f9905f2ecb.png,94,71,bougainvillea,azalea,0.9161982,False,False

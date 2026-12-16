@@ -1,0 +1,37 @@
+{
+  "total_train_time_s": 15.14688515663147,
+  "history": [
+    {
+      "run": "lr0.0001_do0",
+      "stage": "head",
+      "epoch": 1,
+      "ft_lr": 0.0001,
+      "dropout": 0.0,
+      "head_lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "train_loss": 4.641845703125,
+      "train_acc": 0.020833333333333332,
+      "val_loss": 4.502848307291667,
+      "val_acc": 0.0,
+      "epoch_time_s": 12.502516746520996,
+      "checkpoint": "results\\resnet_smoke\\runs\\lr0.0001_do0\\epoch_01.pt"
+    },
+    {
+      "run": "lr0.0001_do0",
+      "stage": "finetune",
+      "epoch": 2,
+      "ft_lr": 0.0001,
+      "dropout": 0.0,
+      "head_lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "train_loss": 4.561319986979167,
+      "train_acc": 0.08333333333333333,
+      "val_loss": 4.332071940104167,
+      "val_acc": 0.0,
+      "epoch_time_s": 2.6413841247558594,
+      "checkpoint": "results\\resnet_smoke\\runs\\lr0.0001_do0\\epoch_02.pt"
+    }
+  ]
+}

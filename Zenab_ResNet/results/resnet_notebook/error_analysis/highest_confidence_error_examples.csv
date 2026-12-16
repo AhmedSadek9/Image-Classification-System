@@ -1,0 +1,13 @@
+image_id,true_id,pred_id,true_name,pred_name,confidence,correct,is_correct
+test/87/109aa43a58a9795550436f.png,87,102,cyclamen,common tulip,1.0,False,False
+test/28/1e9390cd457a6c47e9725d.png,28,9,artichoke,globe thistle,1.0,False,False
+test/50/8cd10523aefceb6f3d073a.png,50,75,petunia,morning glory,1.0,False,False
+test/70/69d131b826e718c620bc50.png,70,48,gazania,daisy,1.0,False,False
+test/68/3ad33f517f228a7a54843a.png,68,103,windflower,wild rose,0.99999976,False,False
+test/67/81b815980ce40c590cde8c.png,67,14,iris,yellow iris,0.99999964,False,False
+test/102/e5a5a593452d67936cd521.png,102,67,common tulip,iris,0.999998,False,False
+test/79/0427638fb80bc81e2f42a1.png,79,19,anthurium,giant white arum lily,0.9999976,False,False
+test/68/9387f283e52a1d5e6472cd.png,68,61,windflower,japanese anemone,0.9999976,False,False
+test/81/cd09af57f87b3b39eeb7f0.png,81,83,clematis,columbine,0.99999714,False,False
+test/73/3b52f5786e4c5f26c1dfc8.png,73,103,rose,wild rose,0.99999666,False,False
+test/70/559d0eb85e827eec99ccf5.png,70,99,gazania,blanket flower,0.9999887,False,False

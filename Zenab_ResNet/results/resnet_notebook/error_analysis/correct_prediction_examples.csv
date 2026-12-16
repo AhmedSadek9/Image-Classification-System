@@ -1,0 +1,13 @@
+image_id,true_id,pred_id,true_name,pred_name,confidence,correct,is_correct
+test/49/f35acaa995d70bebdcae62.png,49,49,common dandelion,common dandelion,1.0,True,True
+test/0/a8131b2ca160aad7b54b25.png,0,0,pink primrose,pink primrose,1.0,True,True
+test/14/5d3795672cf84b57f526b0.png,14,14,yellow iris,yellow iris,1.0,True,True
+test/53/623470bad250c5c04a322c.png,53,53,sunflower,sunflower,1.0,True,True
+test/47/bd52423dae715a7dee74da.png,47,47,buttercup,buttercup,1.0,True,True
+test/46/33e782a95d296e74ceab2b.png,46,46,marigold,marigold,0.9799438,True,True
+test/4/b4695fae056be0e484102d.png,4,4,wild geranium,wild geranium,0.9999943,True,True
+test/5/7a96fbaa16e9f7cb6c73c0.png,5,5,tiger lily,tiger lily,1.0,True,True
+test/14/e549ed144252cc4e1620a9.png,14,14,yellow iris,yellow iris,0.9999114,True,True
+test/71/e251a8a32f7c886828ed00.png,71,71,azalea,azalea,0.51152474,True,True
+test/20/f4985568171fffa347d020.png,20,20,fire lily,fire lily,1.0,True,True
+test/53/bdb06c0de9a87c27b46bd0.png,53,53,sunflower,sunflower,0.9999964,True,True

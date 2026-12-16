@@ -1,0 +1,9 @@
+{
+  "total_classes": 104,
+  "classes_with_test_samples": 104,
+  "classes_with_perfect_f1": 20,
+  "classes_with_f1_at_least_90_percent": 77,
+  "classes_with_f1_below_80_percent": 2,
+  "minimum_class_f1": 0.5454545454545454,
+  "maximum_class_f1": 1.0
+}

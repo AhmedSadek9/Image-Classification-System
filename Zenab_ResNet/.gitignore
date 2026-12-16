@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter and temporary files
+.ipynb_checkpoints/
+.vscode/
+.env
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Exclude intermediate checkpoints
+*.pt
+
+# Final model
+!/results/resnet_notebook/best_model.pt
+
+# Best checkpoint from each experiment
+!/results/resnet_notebook/runs/lr0.0001_do0/epoch_08.pt
+!/results/resnet_notebook/runs/lr0.0001_do0.3/epoch_08.pt
+!/results/resnet_notebook/runs/lr0.0003_do0/epoch_08.pt
+!/results/resnet_notebook/runs/lr0.0003_do0.3/epoch_08.pt
+!/results/resnet_notebook/runs/extended_lr0.0003_do0.3/epoch_24.pt
+!/results/resnet_notebook/runs/regularized_resnet50_v1/epoch_14.pt
+!/results/resnet_notebook/runs/mixup_resnet50_v1/epoch_07.pt

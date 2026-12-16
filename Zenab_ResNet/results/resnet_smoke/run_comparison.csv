@@ -1,0 +1,2 @@
+run,ft_lr,dropout,best_epoch,best_val_acc,val_loss
+lr0.0001_do0,0.0001,0.0,1,0.0000,4.5028

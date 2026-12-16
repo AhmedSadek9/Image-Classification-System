@@ -1,0 +1,21 @@
+true_class_id,true_class,predicted_class_id,predicted_class,misclassified_images,true_class_support,misclassification_rate
+95,camellia,73,rose,4,37,0.10810810810810811
+49,common dandelion,48,daisy,3,164,0.018292682926829267
+24,grape hyacinth,67,iris,3,24,0.125
+102,common tulip,73,rose,3,114,0.02631578947368421
+77,lotus,72,water lily,3,41,0.07317073170731707
+68,windflower,4,wild geranium,3,76,0.039473684210526314
+73,rose,103,wild rose,3,134,0.022388059701492536
+52,primula,45,wallflower,3,33,0.09090909090909091
+0,pink primrose,103,wild rose,3,79,0.0379746835443038
+68,windflower,103,wild rose,3,76,0.039473684210526314
+50,petunia,75,morning glory,2,58,0.034482758620689655
+68,windflower,61,japanese anemone,2,76,0.02631578947368421
+70,gazania,48,daisy,2,30,0.06666666666666667
+73,rose,102,common tulip,2,134,0.014925373134328358
+73,rose,95,camellia,2,134,0.014925373134328358
+74,thorn apple,75,morning glory,2,36,0.05555555555555555
+69,tree poppy,48,daisy,2,27,0.07407407407407407
+62,black-eyed susan,53,sunflower,2,27,0.07407407407407407
+43,poinsettia,94,bougainvillea,2,32,0.0625
+14,yellow iris,67,iris,2,66,0.030303030303030304

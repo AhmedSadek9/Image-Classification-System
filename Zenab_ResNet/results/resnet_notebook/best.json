@@ -1,0 +1,16 @@
+{
+  "run": "extended_lr0.0003_do0.3",
+  "stage": "finetune",
+  "epoch": 24,
+  "ft_lr": 0.0003,
+  "dropout": 0.3,
+  "head_lr": 0.001,
+  "batch_size": 16,
+  "weight_decay": 0.0001,
+  "train_loss": 0.0014335551190295267,
+  "train_acc": 0.9998037484054558,
+  "val_loss": 0.5245693929996371,
+  "val_acc": 0.9156200941915228,
+  "epoch_time_s": 80.31073010000182,
+  "checkpoint": "runs/extended_lr0.0003_do0.3/epoch_24.pt"
+}

@@ -1,0 +1,9 @@
+{
+  "mean_correct_confidence": 0.9868561676840579,
+  "mean_incorrect_confidence": 0.8241251317938931,
+  "median_correct_confidence": 1.0,
+  "median_incorrect_confidence": 0.8895414500000001,
+  "incorrect_confidence_at_least_90_percent": 126,
+  "incorrect_confidence_at_least_95_percent": 105,
+  "incorrect_confidence_at_least_99_percent": 66
+}

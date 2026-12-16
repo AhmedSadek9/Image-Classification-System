@@ -1,0 +1,35 @@
+{
+  "arch": "resnet50",
+  "head_epochs": 3,
+  "ft_epochs": 27,
+  "batch_size": 16,
+  "head_lr": 0.001,
+  "lrs": [
+    0.0001,
+    0.0003
+  ],
+  "dropouts": [
+    0.0,
+    0.3
+  ],
+  "weight_decay": 0.0001,
+  "workers": 0,
+  "seed": 42,
+  "normalization": "imagenet",
+  "image_size": 224,
+  "train_augmentation": true,
+  "data_fingerprints": {
+    "train.csv": "d9625ebac585e881a884a0a4d80eca3d79d5e268a44c4ea983a3048e40721d0d",
+    "val.csv": "9c0916bfab2a972726dcb7bf1d9497a5b1274db51776afeee1f60c10be40787b",
+    "test.csv": "5d9b4e38cddbe8d9fa814874e8d5fcfb5de3aa4f27251d2efd93c6d8361d7972",
+    "class_to_idx.json": "30f135b5b918ffa33c3ae81d1b1904ee0fdeb3ba6727cb3bb2bb53945c5bbe00",
+    "idx_to_class.json": "d556fe52bb0104583b7c7907121df452256193677bf19918006dde476302f6ea",
+    "train_indices.npy": "35fd7e4af5e694cd2776fa091fd0f2eb664abd68e0859ac68fe5ca42b428bb77",
+    "val_indices.npy": "ab6d360538d08274af004610c484fc87f87fea3b74bd34e126739b05a5ce693d"
+  },
+  "run": "extended_lr0.0003_do0.3",
+  "ft_lr": 0.0003,
+  "dropout": 0.3,
+  "patience": 5,
+  "max_total_epochs": 30
+}
