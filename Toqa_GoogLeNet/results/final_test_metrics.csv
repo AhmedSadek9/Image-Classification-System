@@ -1,0 +1,8 @@
+Metric,Value
+accuracy,0.8273168103448276
+macro_precision,0.8329119995780457
+macro_recall,0.7935730382178967
+macro_f1,0.8046376292280427
+total_inference_time_seconds,12.551291300682351
+average_inference_time_ms,3.3812745960889954
+test_images,3712

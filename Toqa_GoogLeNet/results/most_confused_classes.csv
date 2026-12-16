@@ -1,0 +1,481 @@
+﻿true_class_id,true_class,predicted_class_id,predicted_class,confusion_count
+73,rose,102,common tulip,7
+68,windflower,4,wild geranium,6
+102,common tulip,53,sunflower,6
+4,wild geranium,103,wild rose,6
+73,rose,95,camellia,5
+73,rose,30,carnation,5
+103,wild rose,4,wild geranium,5
+67,iris,4,wild geranium,5
+67,iris,14,yellow iris,5
+75,morning glory,103,wild rose,4
+0,pink primrose,103,wild rose,4
+85,tree mallow,82,hibiscus,4
+48,daisy,68,windflower,4
+49,common dandelion,48,daisy,4
+13,spear thistle,103,wild rose,4
+4,wild geranium,47,buttercup,3
+94,bougainvillea,71,azalea,3
+68,windflower,61,japanese anemone,3
+67,iris,8,monkshood,3
+14,yellow iris,67,iris,3
+18,balloon flower,67,iris,3
+62,black-eyed susan,53,sunflower,3
+96,mallow,4,wild geranium,3
+0,pink primrose,4,wild geranium,3
+4,wild geranium,68,windflower,3
+87,cyclamen,102,common tulip,3
+28,artichoke,9,globe thistle,3
+102,common tulip,73,rose,3
+68,windflower,0,pink primrose,3
+49,common dandelion,13,spear thistle,3
+47,buttercup,103,wild rose,3
+21,pincushion flower,30,carnation,3
+27,stemless gentian,67,iris,3
+52,primula,68,windflower,3
+103,wild rose,0,pink primrose,3
+75,morning glory,97,mexican petunia,2
+75,morning glory,94,bougainvillea,2
+79,anthurium,102,common tulip,2
+77,lotus,48,daisy,2
+81,clematis,4,wild geranium,2
+77,lotus,15,globe-flower,2
+75,morning glory,50,petunia,2
+82,hibiscus,48,daisy,2
+82,hibiscus,50,petunia,2
+83,columbine,67,iris,2
+86,magnolia,103,wild rose,2
+95,camellia,96,mallow,2
+95,camellia,73,rose,2
+94,bougainvillea,102,common tulip,2
+4,wild geranium,75,morning glory,2
+96,mallow,88,watercress,2
+4,wild geranium,67,iris,2
+95,camellia,103,wild rose,2
+4,wild geranium,0,pink primrose,2
+4,wild geranium,56,gaura,2
+2,canterbury bells,67,iris,2
+81,clematis,103,wild rose,2
+83,columbine,102,common tulip,2
+68,windflower,77,lotus,2
+70,gazania,53,sunflower,2
+71,azalea,30,carnation,2
+73,rose,29,sweet william,2
+69,tree poppy,48,daisy,2
+73,rose,103,wild rose,2
+74,thorn apple,75,morning glory,2
+53,sunflower,45,wallflower,2
+53,sunflower,46,marigold,2
+61,japanese anemone,103,wild rose,2
+67,iris,103,wild rose,2
+18,balloon flower,75,morning glory,2
+21,pincushion flower,9,globe thistle,2
+18,balloon flower,4,wild geranium,2
+75,morning glory,4,wild geranium,2
+73,rose,53,sunflower,2
+73,rose,71,azalea,2
+73,rose,28,artichoke,2
+50,petunia,75,morning glory,2
+49,common dandelion,72,water lily,2
+50,petunia,67,iris,2
+51,wild pansy,75,morning glory,2
+24,grape hyacinth,13,spear thistle,2
+46,marigold,70,gazania,2
+47,buttercup,4,wild geranium,2
+47,buttercup,53,sunflower,2
+49,common dandelion,11,colt's foot,2
+49,common dandelion,45,wallflower,2
+29,sweet william,30,carnation,2
+43,poinsettia,53,sunflower,2
+42,sword lily,90,hippeastrum,2
+33,cosmos,48,daisy,2
+38,siam tulip,86,magnolia,2
+41,daffodil,14,yellow iris,2
+42,sword lily,41,daffodil,2
+103,wild rose,47,buttercup,2
+103,wild rose,68,windflower,2
+102,common tulip,48,daisy,2
+102,common tulip,86,magnolia,2
+3,sweet pea,14,yellow iris,1
+102,common tulip,79,anthurium,1
+103,wild rose,8,monkshood,1
+103,wild rose,13,spear thistle,1
+103,wild rose,43,poinsettia,1
+103,wild rose,56,gaura,1
+103,wild rose,67,iris,1
+103,wild rose,71,azalea,1
+103,wild rose,74,thorn apple,1
+103,wild rose,81,clematis,1
+103,wild rose,94,bougainvillea,1
+96,mallow,103,wild rose,1
+97,mexican petunia,8,monkshood,1
+97,mexican petunia,67,iris,1
+100,trumpet creeper,10,snapdragon,1
+4,wild geranium,51,wild pansy,1
+4,wild geranium,43,poinsettia,1
+4,wild geranium,18,balloon flower,1
+3,sweet pea,89,canna lily,1
+3,sweet pea,79,anthurium,1
+3,sweet pea,53,sunflower,1
+96,mallow,95,camellia,1
+96,mallow,91,bee balm,1
+96,mallow,82,hibiscus,1
+96,mallow,68,windflower,1
+96,mallow,15,globe-flower,1
+96,mallow,0,pink primrose,1
+95,camellia,87,cyclamen,1
+95,camellia,83,columbine,1
+95,camellia,79,anthurium,1
+95,camellia,71,azalea,1
+39,lenten rose,96,mallow,1
+39,lenten rose,95,camellia,1
+39,lenten rose,83,columbine,1
+39,lenten rose,73,rose,1
+39,lenten rose,29,sweet william,1
+38,siam tulip,102,common tulip,1
+38,siam tulip,73,rose,1
+38,siam tulip,42,sword lily,1
+35,ruby-lipped cattleya,42,sword lily,1
+34,alpine sea holly,13,spear thistle,1
+34,alpine sea holly,9,globe thistle,1
+33,cosmos,65,osteospermum,1
+32,love in the mist,91,bee balm,1
+32,love in the mist,81,clematis,1
+31,garden phlox,52,primula,1
+31,garden phlox,50,petunia,1
+43,poinsettia,57,geranium,1
+43,poinsettia,48,daisy,1
+42,sword lily,81,clematis,1
+42,sword lily,25,corn poppy,1
+42,sword lily,10,snapdragon,1
+42,sword lily,8,monkshood,1
+41,daffodil,102,common tulip,1
+41,daffodil,53,sunflower,1
+41,daffodil,49,common dandelion,1
+41,daffodil,47,buttercup,1
+41,daffodil,7,bird of paradise,1
+40,barberton daisy,53,sunflower,1
+40,barberton daisy,49,common dandelion,1
+40,barberton daisy,48,daisy,1
+40,barberton daisy,46,marigold,1
+39,lenten rose,102,common tulip,1
+29,sweet william,102,common tulip,1
+29,sweet william,96,mallow,1
+29,sweet william,88,watercress,1
+29,sweet william,73,rose,1
+29,sweet william,47,buttercup,1
+29,sweet william,39,lenten rose,1
+29,sweet william,4,wild geranium,1
+28,artichoke,91,bee balm,1
+28,artichoke,86,magnolia,1
+28,artichoke,49,common dandelion,1
+28,artichoke,13,spear thistle,1
+27,stemless gentian,83,columbine,1
+27,stemless gentian,75,morning glory,1
+43,poinsettia,94,bougainvillea,1
+43,poinsettia,73,rose,1
+43,poinsettia,72,water lily,1
+46,marigold,49,common dandelion,1
+46,marigold,48,daisy,1
+46,marigold,45,wallflower,1
+46,marigold,30,carnation,1
+45,wallflower,103,wild rose,1
+45,wallflower,68,windflower,1
+45,wallflower,53,sunflower,1
+45,wallflower,50,petunia,1
+45,wallflower,47,buttercup,1
+45,wallflower,41,daffodil,1
+45,wallflower,29,sweet william,1
+45,wallflower,21,pincushion flower,1
+45,wallflower,14,yellow iris,1
+44,bolero deep blue,51,wild pansy,1
+43,poinsettia,102,common tulip,1
+30,carnation,26,prince of wales feathers,1
+48,daisy,65,osteospermum,1
+48,daisy,53,sunflower,1
+48,daisy,51,wild pansy,1
+48,daisy,46,marigold,1
+48,daisy,29,sweet william,1
+48,daisy,28,artichoke,1
+48,daisy,16,purple coneflower,1
+48,daisy,4,wild geranium,1
+48,daisy,0,pink primrose,1
+47,buttercup,100,trumpet creeper,1
+47,buttercup,88,watercress,1
+47,buttercup,82,hibiscus,1
+47,buttercup,49,common dandelion,1
+47,buttercup,45,wallflower,1
+47,buttercup,36,cape flower,1
+47,buttercup,15,globe-flower,1
+51,wild pansy,83,columbine,1
+51,wild pansy,47,buttercup,1
+51,wild pansy,4,wild geranium,1
+50,petunia,102,common tulip,1
+50,petunia,97,mexican petunia,1
+50,petunia,90,hippeastrum,1
+50,petunia,74,thorn apple,1
+50,petunia,73,rose,1
+50,petunia,71,azalea,1
+50,petunia,30,carnation,1
+50,petunia,29,sweet william,1
+50,petunia,18,balloon flower,1
+49,common dandelion,53,sunflower,1
+49,common dandelion,47,buttercup,1
+49,common dandelion,25,corn poppy,1
+48,daisy,71,azalea,1
+27,stemless gentian,18,balloon flower,1
+25,corn poppy,79,anthurium,1
+25,corn poppy,49,common dandelion,1
+25,corn poppy,4,wild geranium,1
+24,grape hyacinth,102,common tulip,1
+24,grape hyacinth,67,iris,1
+24,grape hyacinth,8,monkshood,1
+24,grape hyacinth,4,wild geranium,1
+22,fritillary,68,windflower,1
+21,pincushion flower,103,wild rose,1
+21,pincushion flower,96,mallow,1
+21,pincushion flower,13,spear thistle,1
+52,primula,45,wallflower,1
+52,primula,41,daffodil,1
+52,primula,31,garden phlox,1
+52,primula,14,yellow iris,1
+55,bishop of llandaff,45,wallflower,1
+53,sunflower,103,wild rose,1
+53,sunflower,81,clematis,1
+53,sunflower,70,gazania,1
+53,sunflower,68,windflower,1
+53,sunflower,49,common dandelion,1
+53,sunflower,48,daisy,1
+53,sunflower,43,poinsettia,1
+52,primula,103,wild rose,1
+52,primula,88,watercress,1
+52,primula,73,rose,1
+52,primula,51,wild pansy,1
+52,primula,50,petunia,1
+52,primula,48,daisy,1
+52,primula,47,buttercup,1
+27,stemless gentian,50,petunia,1
+67,iris,42,sword lily,1
+67,iris,41,daffodil,1
+67,iris,13,spear thistle,1
+67,iris,0,pink primrose,1
+66,spring crocus,102,common tulip,1
+66,spring crocus,95,camellia,1
+66,spring crocus,87,cyclamen,1
+66,spring crocus,28,artichoke,1
+62,black-eyed susan,103,wild rose,1
+62,black-eyed susan,102,common tulip,1
+62,black-eyed susan,43,poinsettia,1
+58,orange dahlia,53,sunflower,1
+56,gaura,103,wild rose,1
+56,gaura,96,mallow,1
+56,gaura,67,iris,1
+56,gaura,4,wild geranium,1
+17,peruvian lily,73,rose,1
+17,peruvian lily,48,daisy,1
+17,peruvian lily,7,bird of paradise,1
+16,purple coneflower,53,sunflower,1
+16,purple coneflower,45,wallflower,1
+15,globe-flower,77,lotus,1
+15,globe-flower,48,daisy,1
+15,globe-flower,47,buttercup,1
+67,iris,102,common tulip,1
+67,iris,96,mallow,1
+67,iris,95,camellia,1
+67,iris,78,toad lily,1
+67,iris,75,morning glory,1
+67,iris,74,thorn apple,1
+67,iris,56,gaura,1
+67,iris,52,primula,1
+69,tree poppy,82,hibiscus,1
+69,tree poppy,77,lotus,1
+69,tree poppy,74,thorn apple,1
+68,windflower,103,wild rose,1
+68,windflower,102,common tulip,1
+68,windflower,78,toad lily,1
+68,windflower,74,thorn apple,1
+68,windflower,72,water lily,1
+68,windflower,51,wild pansy,1
+68,windflower,49,common dandelion,1
+68,windflower,48,daisy,1
+68,windflower,14,yellow iris,1
+68,windflower,13,spear thistle,1
+21,pincushion flower,4,wild geranium,1
+18,balloon flower,86,magnolia,1
+18,balloon flower,21,pincushion flower,1
+73,rose,16,purple coneflower,1
+73,rose,15,globe-flower,1
+72,water lily,102,common tulip,1
+72,water lily,77,lotus,1
+72,water lily,68,windflower,1
+71,azalea,102,common tulip,1
+71,azalea,96,mallow,1
+71,azalea,94,bougainvillea,1
+71,azalea,75,morning glory,1
+71,azalea,57,geranium,1
+71,azalea,48,daisy,1
+71,azalea,4,wild geranium,1
+70,gazania,102,common tulip,1
+70,gazania,99,blanket flower,1
+70,gazania,73,rose,1
+70,gazania,48,daisy,1
+75,morning glory,13,spear thistle,1
+75,morning glory,0,pink primrose,1
+74,thorn apple,103,wild rose,1
+74,thorn apple,86,magnolia,1
+74,thorn apple,83,columbine,1
+74,thorn apple,50,petunia,1
+74,thorn apple,49,common dandelion,1
+74,thorn apple,5,tiger lily,1
+73,rose,86,magnolia,1
+73,rose,74,thorn apple,1
+73,rose,52,primula,1
+73,rose,51,wild pansy,1
+73,rose,50,petunia,1
+73,rose,48,daisy,1
+73,rose,45,wallflower,1
+73,rose,21,pincushion flower,1
+13,spear thistle,75,morning glory,1
+13,spear thistle,73,rose,1
+13,spear thistle,68,windflower,1
+12,king protea,102,common tulip,1
+12,king protea,49,common dandelion,1
+12,king protea,28,artichoke,1
+11,colt's foot,49,common dandelion,1
+11,colt's foot,28,artichoke,1
+10,snapdragon,103,wild rose,1
+10,snapdragon,91,bee balm,1
+10,snapdragon,57,geranium,1
+10,snapdragon,53,sunflower,1
+10,snapdragon,52,primula,1
+10,snapdragon,45,wallflower,1
+75,morning glory,49,common dandelion,1
+75,morning glory,14,yellow iris,1
+79,anthurium,19,giant white arum lily,1
+78,toad lily,103,wild rose,1
+78,toad lily,96,mallow,1
+78,toad lily,91,bee balm,1
+78,toad lily,89,canna lily,1
+78,toad lily,83,columbine,1
+78,toad lily,8,monkshood,1
+77,lotus,80,frangipani,1
+77,lotus,79,anthurium,1
+77,lotus,73,rose,1
+77,lotus,72,water lily,1
+77,lotus,43,poinsettia,1
+76,passion flower,48,daisy,1
+75,morning glory,74,thorn apple,1
+75,morning glory,73,rose,1
+14,yellow iris,7,bird of paradise,1
+82,hibiscus,39,lenten rose,1
+82,hibiscus,30,carnation,1
+82,hibiscus,25,corn poppy,1
+82,hibiscus,14,yellow iris,1
+82,hibiscus,0,pink primrose,1
+81,clematis,102,common tulip,1
+81,clematis,95,camellia,1
+81,clematis,73,rose,1
+81,clematis,67,iris,1
+81,clematis,49,common dandelion,1
+81,clematis,48,daisy,1
+81,clematis,18,balloon flower,1
+81,clematis,14,yellow iris,1
+81,clematis,13,spear thistle,1
+80,frangipani,43,poinsettia,1
+79,anthurium,77,lotus,1
+87,cyclamen,17,peruvian lily,1
+87,cyclamen,10,snapdragon,1
+87,cyclamen,3,sweet pea,1
+86,magnolia,95,camellia,1
+86,magnolia,94,bougainvillea,1
+86,magnolia,87,cyclamen,1
+86,magnolia,83,columbine,1
+86,magnolia,80,frangipani,1
+86,magnolia,77,lotus,1
+86,magnolia,68,windflower,1
+86,magnolia,31,garden phlox,1
+84,desert-rose,81,clematis,1
+83,columbine,14,yellow iris,1
+83,columbine,4,wild geranium,1
+82,hibiscus,88,watercress,1
+82,hibiscus,52,primula,1
+90,hippeastrum,80,frangipani,1
+90,hippeastrum,77,lotus,1
+90,hippeastrum,74,thorn apple,1
+90,hippeastrum,71,azalea,1
+90,hippeastrum,50,petunia,1
+90,hippeastrum,49,common dandelion,1
+90,hippeastrum,41,daffodil,1
+90,hippeastrum,14,yellow iris,1
+89,canna lily,82,hibiscus,1
+89,canna lily,23,red ginger,1
+87,cyclamen,88,watercress,1
+87,cyclamen,86,magnolia,1
+87,cyclamen,77,lotus,1
+87,cyclamen,73,rose,1
+87,cyclamen,68,windflower,1
+87,cyclamen,45,wallflower,1
+10,snapdragon,3,sweet pea,1
+9,globe thistle,74,thorn apple,1
+9,globe thistle,24,grape hyacinth,1
+9,globe thistle,21,pincushion flower,1
+8,monkshood,67,iris,1
+8,monkshood,49,common dandelion,1
+7,bird of paradise,103,wild rose,1
+7,bird of paradise,49,common dandelion,1
+5,tiger lily,103,wild rose,1
+5,tiger lily,92,pink quill,1
+5,tiger lily,82,hibiscus,1
+5,tiger lily,72,water lily,1
+5,tiger lily,49,common dandelion,1
+5,tiger lily,45,wallflower,1
+5,tiger lily,25,corn poppy,1
+90,hippeastrum,94,bougainvillea,1
+95,camellia,30,carnation,1
+94,bougainvillea,53,sunflower,1
+94,bougainvillea,51,wild pansy,1
+94,bougainvillea,10,snapdragon,1
+93,foxglove,25,corn poppy,1
+93,foxglove,14,yellow iris,1
+93,foxglove,13,spear thistle,1
+92,pink quill,18,balloon flower,1
+91,bee balm,103,wild rose,1
+91,bee balm,72,water lily,1
+91,bee balm,53,sunflower,1
+91,bee balm,48,daisy,1
+91,bee balm,13,spear thistle,1
+91,bee balm,12,king protea,1
+90,hippeastrum,102,common tulip,1
+10,snapdragon,24,grape hyacinth,1
+100,trumpet creeper,102,common tulip,1
+3,sweet pea,10,snapdragon,1
+3,sweet pea,2,canterbury bells,1
+2,canterbury bells,86,magnolia,1
+2,canterbury bells,75,morning glory,1
+2,canterbury bells,25,corn poppy,1
+2,canterbury bells,8,monkshood,1
+0,pink primrose,82,hibiscus,1
+0,pink primrose,75,morning glory,1
+0,pink primrose,71,azalea,1
+0,pink primrose,68,windflower,1
+0,pink primrose,54,lilac hibiscus,1
+0,pink primrose,8,monkshood,1
+4,wild geranium,91,bee balm,1
+4,wild geranium,73,rose,1
+4,wild geranium,71,azalea,1
+31,garden phlox,21,pincushion flower,1
+31,garden phlox,10,snapdragon,1
+30,carnation,94,bougainvillea,1
+30,carnation,73,rose,1
+30,carnation,71,azalea,1
+30,carnation,49,common dandelion,1
+30,carnation,45,wallflower,1
+102,common tulip,70,gazania,1
+102,common tulip,68,windflower,1
+102,common tulip,67,iris,1
+102,common tulip,31,garden phlox,1
+102,common tulip,28,artichoke,1
+102,common tulip,17,peruvian lily,1
+102,common tulip,14,yellow iris,1
+102,common tulip,5,tiger lily,1
+101,blackberry lily,5,tiger lily,1
