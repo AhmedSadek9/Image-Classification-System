@@ -1,0 +1,38 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "batch_size": 16,
+  "precision": "FP32",
+  "weights": {
+    "CustomCNN": 0.35,
+    "VGG16": 0.25,
+    "ResNet50": 0.3,
+    "GoogLeNet": 0.1
+  },
+  "checkpoints": {
+    "CustomCNN": {
+      "epoch": 28,
+      "sha256": "3995A1DAA91BF28219407980C9344B156A16309E50B7EDD49AECD386EEB82A93",
+      "path": "d:\\Semester Seven\\Deep Learning\\Final Project\\Sadek_Custum CNN\\results\\custom_cnn\\checkpoints\\r3_aug_lr1e-3_best.pth",
+      "parameters": 4767560
+    },
+    "VGG16": {
+      "epoch": 32,
+      "sha256": "569ACC65563EC90FFBB753430DC62256433E629FE0D21BAECD45948C6BF3A161",
+      "path": "d:\\Semester Seven\\Deep Learning\\Final Project\\Basmala_VGG\\results\\VGG_Complete_v1\\EXP01_Baseline\\fine_tuning\\checkpoints\\best_model.pth",
+      "parameters": 14768040
+    },
+    "ResNet50": {
+      "epoch": 24,
+      "sha256": "76B5EEBF517AD5CB8432AE29B04D1A9CA8B6493C779E4C9BA84AAD5E03E18916",
+      "path": "d:\\Semester Seven\\Deep Learning\\Final Project\\Zenab_ResNet\\results\\resnet_notebook\\best_model.pt",
+      "parameters": 23721128
+    },
+    "GoogLeNet": {
+      "epoch": 5,
+      "sha256": "1B4DD8872105F9C23048DB7F473F1F50215D400A72257F2B928ECB872961348C",
+      "path": "d:\\Semester Seven\\Deep Learning\\Final Project\\Toqa_GoogLeNet\\checkpoints\\finetuning\\lr_1e-04\\best_model.pth",
+      "parameters": 10249688
+    }
+  }
+}

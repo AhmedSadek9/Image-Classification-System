@@ -1,0 +1,19 @@
+{
+    "method": "Weighted Soft Voting",
+    "selection_split": "validation",
+    "selection_metric": "macro_f1",
+    "weight_grid_step": 0.05,
+    "weights": {
+        "CustomCNN": 0.35,
+        "VGG16": 0.25,
+        "ResNet50": 0.3,
+        "GoogLeNet": 0.1
+    },
+    "validation_metrics": {
+        "accuracy": 0.9191522762951334,
+        "macro_f1": 0.9109517222108889,
+        "macro_precision": 0.9292154789112959,
+        "macro_recall": 0.9026152118077493
+    },
+    "test_used_for_selection": false
+}

@@ -1,0 +1,211 @@
+true_class,predicted_class,count
+grape hyacinth,iris,4
+common tulip,rose,4
+common dandelion,daisy,3
+wild rose,wild geranium,3
+camellia,rose,3
+lotus,water lily,3
+windflower,wild geranium,3
+thorn apple,morning glory,3
+rose,common tulip,3
+pink primrose,wild rose,3
+poinsettia,rose,2
+sword lily,daffodil,2
+balloon flower,iris,2
+lenten rose,magnolia,2
+yellow iris,iris,2
+daisy,common dandelion,2
+artichoke,globe thistle,2
+sword lily,iris,2
+sunflower,daffodil,2
+sunflower,black-eyed susan,2
+windflower,wild rose,2
+black-eyed susan,sunflower,2
+primula,wallflower,2
+gazania,daisy,2
+rose,sunflower,2
+windflower,japanese anemone,2
+petunia,morning glory,2
+balloon flower,columbine,2
+mallow,wild geranium,2
+common tulip,iris,2
+camellia,mallow,2
+bougainvillea,azalea,2
+anthurium,cyclamen,2
+magnolia,windflower,2
+wild geranium,wild rose,2
+snapdragon,foxglove,1
+snapdragon,bougainvillea,1
+bird of paradise,marigold,1
+tiger lily,azalea,1
+tiger lily,common dandelion,1
+tiger lily,bird of paradise,1
+wild geranium,windflower,1
+sweet pea,snapdragon,1
+wild geranium,pink primrose,1
+snapdragon,primula,1
+balloon flower,morning glory,1
+pincushion flower,carnation,1
+pincushion flower,common dandelion,1
+spear thistle,pink primrose,1
+king protea,sunflower,1
+daffodil,yellow iris,1
+lenten rose,windflower,1
+siam tulip,desert-rose,1
+love in the mist,bee balm,1
+carnation,azalea,1
+sword lily,hippeastrum,1
+daffodil,common tulip,1
+daffodil,common dandelion,1
+poinsettia,sweet william,1
+poinsettia,bougainvillea,1
+sweet pea,poinsettia,1
+pincushion flower,sweet william,1
+balloon flower,thorn apple,1
+balloon flower,wild geranium,1
+purple coneflower,bishop of llandaff,1
+peruvian lily,rose,1
+grape hyacinth,monkshood,1
+pincushion flower,wild rose,1
+artichoke,spear thistle,1
+stemless gentian,balloon flower,1
+sweet william,primula,1
+sweet william,rose,1
+sweet william,hibiscus,1
+artichoke,thorn apple,1
+sweet william,common tulip,1
+carnation,marigold,1
+carnation,bougainvillea,1
+pink primrose,petunia,1
+sweet pea,spear thistle,1
+pink primrose,wild geranium,1
+canterbury bells,thorn apple,1
+pink primrose,iris,1
+common dandelion,globe thistle,1
+daisy,common tulip,1
+daisy,bee balm,1
+daisy,marigold,1
+buttercup,iris,1
+daisy,pincushion flower,1
+buttercup,common dandelion,1
+buttercup,wild pansy,1
+buttercup,wild geranium,1
+marigold,rose,1
+buttercup,marigold,1
+buttercup,yellow iris,1
+marigold,sunflower,1
+marigold,common dandelion,1
+wallflower,buttercup,1
+wallflower,mallow,1
+daffodil,buttercup,1
+sword lily,mexican petunia,1
+wallflower,pincushion flower,1
+wallflower,yellow iris,1
+wallflower,wild geranium,1
+poinsettia,common tulip,1
+sunflower,wild rose,1
+sunflower,common dandelion,1
+primula,iris,1
+primula,daisy,1
+primula,buttercup,1
+wild pansy,wild rose,1
+wild pansy,morning glory,1
+petunia,camellia,1
+petunia,pink primrose,1
+common dandelion,sunflower,1
+windflower,pink primrose,1
+iris,wild rose,1
+iris,windflower,1
+iris,daffodil,1
+iris,yellow iris,1
+iris,snapdragon,1
+windflower,water lily,1
+windflower,common tulip,1
+tree poppy,windflower,1
+gazania,tiger lily,1
+gazania,sweet william,1
+gazania,barberton daisy,1
+gazania,sunflower,1
+gazania,blanket flower,1
+tree poppy,daisy,1
+windflower,daisy,1
+azalea,grape hyacinth,1
+gazania,common tulip,1
+azalea,carnation,1
+azalea,rose,1
+rose,pincushion flower,1
+gaura,pink primrose,1
+gaura,wild geranium,1
+sunflower,windflower,1
+gaura,mallow,1
+black-eyed susan,wallflower,1
+primula,yellow iris,1
+primula,wild geranium,1
+primula,daffodil,1
+petunia,mexican petunia,1
+wild pansy,wild geranium,1
+petunia,snapdragon,1
+rose,wild rose,1
+rose,camellia,1
+rose,magnolia,1
+rose,lotus,1
+rose,daisy,1
+rose,azalea,1
+rose,carnation,1
+rose,barberton daisy,1
+rose,purple coneflower,1
+water lily,lotus,1
+rose,sweet william,1
+lotus,snapdragon,1
+thorn apple,wild rose,1
+morning glory,spear thistle,1
+thorn apple,iris,1
+thorn apple,yellow iris,1
+frangipani,moon orchid,1
+frangipani,primula,1
+frangipani,cyclamen,1
+frangipani,iris,1
+clematis,tiger lily,1
+clematis,rose,1
+clematis,columbine,1
+clematis,wild geranium,1
+clematis,hippeastrum,1
+morning glory,wild rose,1
+toad lily,wild geranium,1
+lotus,globe-flower,1
+toad lily,columbine,1
+toad lily,canna lily,1
+anthurium,giant white arum lily,1
+thorn apple,magnolia,1
+columbine,iris,1
+columbine,primula,1
+columbine,daffodil,1
+hibiscus,mallow,1
+clematis,wild rose,1
+hibiscus,carnation,1
+clematis,bee balm,1
+magnolia,rose,1
+hippeastrum,yellow iris,1
+hippeastrum,snapdragon,1
+bee balm,spear thistle,1
+magnolia,cyclamen,1
+cyclamen,common tulip,1
+canna lily,hibiscus,1
+magnolia,wild rose,1
+cyclamen,sweet pea,1
+bougainvillea,rose,1
+bougainvillea,wallflower,1
+foxglove,iris,1
+bougainvillea,wild geranium,1
+bee balm,iris,1
+camellia,wild rose,1
+camellia,magnolia,1
+camellia,columbine,1
+mallow,bougainvillea,1
+mallow,buttercup,1
+mallow,wallflower,1
+mallow,camellia,1
+common tulip,sunflower,1
+common tulip,tiger lily,1
+common tulip,camellia,1
+wild rose,rose,1
