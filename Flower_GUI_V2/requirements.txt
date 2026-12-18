@@ -1,0 +1,3 @@
+# Install only the interface dependency in your working CNN environment.
+# Do not reinstall torch/torchvision or use the merged root requirements.
+streamlit>=1.39,<2
