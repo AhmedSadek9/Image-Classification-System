@@ -1,0 +1,8 @@
+model,reported_ms_per_image,source
+CustomCNN,1.0268,Team-reported; verify original run
+VGG16,7.5513,Team-reported; verify original run
+ResNet50,1.814,Team-reported; verify original run
+GoogLeNet,3.3812745960889954,final_test_metrics.csv; RTX 4060 Laptop GPU
+Qwen-VL,1103.8335085398728,"test_metrics.json; RTX 2050, 4-bit NF4"
+Equal Soft Voting,,Not measured
+Selected Weighted Ensemble,,Not measured
